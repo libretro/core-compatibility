@@ -41162,35 +41162,6 @@
 		</dipswitch>
 		<driver status="good" color="good" sound="good" graphic="good" palettesize="32768"/>
 	</game>
-	<game name="namcoc74" sourcefile="namcos22.c">
-		<description>Namco C74 BIOS</description>
-		<year>1994</year>
-		<manufacturer>Namco</manufacturer>
-		<rom name="c74.bin" size="16384" crc="a3dce360" sha1="8f3248b1890abb2e649927240ae46f73bb171e3b" region="user4" offset="0"/>
-		<chip type="cpu" name="68020" clock="24576000"/>
-		<chip type="cpu" name="C71" clock="40000000"/>
-		<chip type="cpu" name="C71" clock="40000000"/>
-		<chip type="cpu" name="M37702" clock="8192000"/>
-		<chip type="audio" name="C352" clock="24576000"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="59.904060"/>
-		<sound channels="2"/>
-		<input players="1" control="paddle" buttons="3" coins="2" service="yes"/>
-		<dipswitch name="Cabinet">
-			<dipvalue name="50 Inch"/>
-			<dipvalue name="Twin"/>
-			<dipvalue name="Standard" default="yes"/>
-			<dipvalue name="Deluxe"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode 2">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="32768"/>
-	</game>
 	<game name="ridgerac" sourcefile="namcos22.c" romof="namcoc74">
 		<description>Ridge Racer (World, RR2 Ver.B)</description>
 		<year>1993</year>
@@ -88942,6 +88913,258 @@
 		</dipswitch>
 		<driver status="good" color="imperfect" sound="good" graphic="good" palettesize="256"/>
 	</game>
+	<game name="wyvernf0" sourcefile="wyvernf0.c">
+		<description>Wyvern F-0 (Rev 1)</description>
+		<year>1985</year>
+		<manufacturer>Taito Corporation</manufacturer>
+		<rom name="a39_01-1.ic37" size="16384" crc="a94887ec" sha1="0b4406290810494e88442dcec7a750c7d3cf316a" region="cpu1" offset="0"/>
+		<rom name="a39_02-1.ic36" size="16384" crc="171cfdbe" sha1="41d922df00c869b8f1f6a026dbe102afffc42cc6" region="cpu1" offset="4000"/>
+		<rom name="a39_03.ic35" size="16384" crc="50314281" sha1="0f4805f06b92c170469b7bc2c0342db919107a91" region="user1" offset="0"/>
+		<rom name="a39_04.ic34" size="16384" crc="7a225bf9" sha1="4f0c287051e27f5bc936736225003a685cdf8ad3" region="user1" offset="4000"/>
+		<rom name="a39_05.ic33" size="16384" crc="41f21a67" sha1="bee4a692259c727baf5fc4f47e09efb953b1c94e" region="user1" offset="8000"/>
+		<rom name="a39_06.ic32" size="16384" crc="deb2d850" sha1="1d1f265e320fb2a48507c3133fd8a080f7bc4846" region="user1" offset="c000"/>
+		<rom name="a39_16.ic26" size="16384" crc="5a681fb4" sha1="e31e751a54fa9853acb462ce22dd2ff5286808f0" region="cpu2" offset="0"/>
+		<rom name="a39_mc68705p5s.ic23" size="2048" crc="14bff574" sha1="c91446540e7628b3e62135e2f560a118f7e0dad4" region="cpu3" offset="0"/>
+		<rom name="a39_11.ic99" size="16384" crc="af70e1dc" sha1="98dba673750cdfdf25c119c24da10428eff6591b" region="gfx1" offset="0"/>
+		<rom name="a39_10.ic78" size="16384" crc="a84380fb" sha1="ed77892c1a789040fdfecd5903a23b8cbc1df1da" region="gfx1" offset="4000"/>
+		<rom name="a39_09.ic96" size="16384" crc="c0cee243" sha1="97f66dde552c7a011ecc7ca8da0e62bc83ef8102" region="gfx1" offset="8000"/>
+		<rom name="a39_08.ic75" size="16384" crc="0ad69501" sha1="29037c60bed9435568e997689d193f161f6a4f5b" region="gfx1" offset="c000"/>
+		<rom name="a39_15.ic99" size="8192" crc="90a66147" sha1="8515c43980b7fa55933ca74fb23172e8c832a830" region="gfx2" offset="0"/>
+		<rom name="a39_14.ic73" size="8192" crc="a31f3507" sha1="f72e089dbd700639d64e418812d4b6f4dc1dff75" region="gfx2" offset="2000"/>
+		<rom name="a39_13.ic100" size="8192" crc="be708238" sha1="f12d433af7bf6010dea9454a1b3bb2990a42a372" region="gfx2" offset="4000"/>
+		<rom name="a39_12.ic74" size="8192" crc="1cc389de" sha1="4213484d3a82688f312811e7a5c4d128e40584c3" region="gfx2" offset="6000"/>
+		<chip type="cpu" name="Z80" clock="6000000"/>
+		<chip type="cpu" name="Z80" clock="4000000"/>
+		<chip type="cpu" name="M68705" clock="3000000"/>
+		<chip type="audio" name="AY-3-8910" clock="2000000"/>
+		<chip type="audio" name="AY-3-8910" clock="2000000"/>
+		<chip type="audio" name="MSM5232" clock="2000000"/>
+		<chip type="audio" name="DAC"/>
+		<video screen="raster" orientation="vertical" width="224" height="256" aspectx="3" aspecty="4" refresh="60.000000"/>
+		<sound channels="1"/>
+		<input players="2" control="joy8way" buttons="3" coins="2" tilt="yes"/>
+		<dipswitch name="Bonus Life">
+			<dipvalue name="?? 0"/>
+			<dipvalue name="?? 1"/>
+			<dipvalue name="?? 2"/>
+			<dipvalue name="?? 3" default="yes"/>
+		</dipswitch>
+		<dipswitch name="Free Play">
+			<dipvalue name="Off" default="yes"/>
+			<dipvalue name="On"/>
+		</dipswitch>
+		<dipswitch name="Lives">
+			<dipvalue name="2"/>
+			<dipvalue name="3" default="yes"/>
+			<dipvalue name="4"/>
+			<dipvalue name="5"/>
+		</dipswitch>
+		<dipswitch name="Unused">
+			<dipvalue name="Off" default="yes"/>
+			<dipvalue name="On"/>
+		</dipswitch>
+		<dipswitch name="Flip Screen">
+			<dipvalue name="Off" default="yes"/>
+			<dipvalue name="On"/>
+		</dipswitch>
+		<dipswitch name="Cabinet">
+			<dipvalue name="Upright" default="yes"/>
+			<dipvalue name="Cocktail"/>
+		</dipswitch>
+		<dipswitch name="Coin A">
+			<dipvalue name="9 Coins/1 Credit"/>
+			<dipvalue name="8 Coins/1 Credit"/>
+			<dipvalue name="7 Coins/1 Credit"/>
+			<dipvalue name="6 Coins/1 Credit"/>
+			<dipvalue name="5 Coins/1 Credit"/>
+			<dipvalue name="4 Coins/1 Credit"/>
+			<dipvalue name="3 Coins/1 Credit"/>
+			<dipvalue name="2 Coins/1 Credit"/>
+			<dipvalue name="1 Coin/1 Credit" default="yes"/>
+			<dipvalue name="1 Coin/2 Credits"/>
+			<dipvalue name="1 Coin/3 Credits"/>
+			<dipvalue name="1 Coin/4 Credits"/>
+			<dipvalue name="1 Coin/5 Credits"/>
+			<dipvalue name="1 Coin/6 Credits"/>
+			<dipvalue name="1 Coin/7 Credits"/>
+			<dipvalue name="1 Coin/8 Credits"/>
+		</dipswitch>
+		<dipswitch name="Coin B">
+			<dipvalue name="9 Coins/1 Credit"/>
+			<dipvalue name="8 Coins/1 Credit"/>
+			<dipvalue name="7 Coins/1 Credit"/>
+			<dipvalue name="6 Coins/1 Credit"/>
+			<dipvalue name="5 Coins/1 Credit"/>
+			<dipvalue name="4 Coins/1 Credit"/>
+			<dipvalue name="3 Coins/1 Credit"/>
+			<dipvalue name="2 Coins/1 Credit"/>
+			<dipvalue name="1 Coin/1 Credit" default="yes"/>
+			<dipvalue name="1 Coin/2 Credits"/>
+			<dipvalue name="1 Coin/3 Credits"/>
+			<dipvalue name="1 Coin/4 Credits"/>
+			<dipvalue name="1 Coin/5 Credits"/>
+			<dipvalue name="1 Coin/6 Credits"/>
+			<dipvalue name="1 Coin/7 Credits"/>
+			<dipvalue name="1 Coin/8 Credits"/>
+		</dipswitch>
+		<dipswitch name="Unknown">
+			<dipvalue name="0" default="yes"/>
+			<dipvalue name="1"/>
+			<dipvalue name="2"/>
+			<dipvalue name="3"/>
+		</dipswitch>
+		<dipswitch name="Unused">
+			<dipvalue name="Off" default="yes"/>
+			<dipvalue name="On"/>
+		</dipswitch>
+		<dipswitch name="Demo Sounds">
+			<dipvalue name="Off"/>
+			<dipvalue name="On" default="yes"/>
+		</dipswitch>
+		<dipswitch name="Coinage Display">
+			<dipvalue name="No"/>
+			<dipvalue name="Yes" default="yes"/>
+		</dipswitch>
+		<dipswitch name="Copyright">
+			<dipvalue name="Taito Corporation" default="yes"/>
+			<dipvalue name="Taito Corp. 1985"/>
+		</dipswitch>
+		<dipswitch name="Invulnerability (Cheat)">
+			<dipvalue name="Off" default="yes"/>
+			<dipvalue name="On"/>
+		</dipswitch>
+		<dipswitch name="Coin Slots">
+			<dipvalue name="1"/>
+			<dipvalue name="2" default="yes"/>
+		</dipswitch>
+		<driver status="good" color="imperfect" sound="imperfect" graphic="good" palettesize="512"/>
+	</game>
+	<game name="wyvernf0a" sourcefile="wyvernf0.c" cloneof="wyvernf0" romof="wyvernf0">
+		<description>Wyvern F-0</description>
+		<year>1985</year>
+		<manufacturer>Taito Corporation</manufacturer>
+		<rom name="soft1_c2a0.ic37" size="16384" crc="15f0beb8" sha1="4105f7064bf94460a020aecca8795553870e3fdc" region="cpu1" offset="0"/>
+		<rom name="soft2_7b60.ic36" size="16384" crc="569a40c4" sha1="5391b6cdc854277e63e4658f79889da4a941ee42" region="cpu1" offset="4000"/>
+		<rom name="ext1.ic35" merge="a39_03.ic35" size="16384" crc="50314281" sha1="0f4805f06b92c170469b7bc2c0342db919107a91" region="user1" offset="0"/>
+		<rom name="ext2.ic34" merge="a39_04.ic34" size="16384" crc="7a225bf9" sha1="4f0c287051e27f5bc936736225003a685cdf8ad3" region="user1" offset="4000"/>
+		<rom name="ext3.ic33" merge="a39_05.ic33" size="16384" crc="41f21a67" sha1="bee4a692259c727baf5fc4f47e09efb953b1c94e" region="user1" offset="8000"/>
+		<rom name="ext4_8ca8.ic32" size="16384" crc="793e36de" sha1="2a316d832ce524250c36602ca910bb4c8befa15d" region="user1" offset="c000"/>
+		<rom name="sound_4182.ic26" merge="a39_16.ic26" size="16384" crc="5a681fb4" sha1="e31e751a54fa9853acb462ce22dd2ff5286808f0" region="cpu2" offset="0"/>
+		<rom name="a39_mc68705p5s.ic23" merge="a39_mc68705p5s.ic23" size="2048" crc="14bff574" sha1="c91446540e7628b3e62135e2f560a118f7e0dad4" region="cpu3" offset="0"/>
+		<rom name="obj4_d779.ic99" merge="a39_11.ic99" size="16384" crc="af70e1dc" sha1="98dba673750cdfdf25c119c24da10428eff6591b" region="gfx1" offset="0"/>
+		<rom name="obj3_5852.ic78" merge="a39_10.ic78" size="16384" crc="a84380fb" sha1="ed77892c1a789040fdfecd5903a23b8cbc1df1da" region="gfx1" offset="4000"/>
+		<rom name="obj2_50fd.ic96" merge="a39_09.ic96" size="16384" crc="c0cee243" sha1="97f66dde552c7a011ecc7ca8da0e62bc83ef8102" region="gfx1" offset="8000"/>
+		<rom name="obj1_bd50.ic75" merge="a39_08.ic75" size="16384" crc="0ad69501" sha1="29037c60bed9435568e997689d193f161f6a4f5b" region="gfx1" offset="c000"/>
+		<rom name="sch_4.ic99" merge="a39_15.ic99" size="8192" crc="90a66147" sha1="8515c43980b7fa55933ca74fb23172e8c832a830" region="gfx2" offset="0"/>
+		<rom name="sch_3.ic73" merge="a39_14.ic73" size="8192" crc="a31f3507" sha1="f72e089dbd700639d64e418812d4b6f4dc1dff75" region="gfx2" offset="2000"/>
+		<rom name="sch_2.ic100" merge="a39_13.ic100" size="8192" crc="be708238" sha1="f12d433af7bf6010dea9454a1b3bb2990a42a372" region="gfx2" offset="4000"/>
+		<rom name="sch_1.ic74" merge="a39_12.ic74" size="8192" crc="1cc389de" sha1="4213484d3a82688f312811e7a5c4d128e40584c3" region="gfx2" offset="6000"/>
+		<chip type="cpu" name="Z80" clock="6000000"/>
+		<chip type="cpu" name="Z80" clock="4000000"/>
+		<chip type="cpu" name="M68705" clock="3000000"/>
+		<chip type="audio" name="AY-3-8910" clock="2000000"/>
+		<chip type="audio" name="AY-3-8910" clock="2000000"/>
+		<chip type="audio" name="MSM5232" clock="2000000"/>
+		<chip type="audio" name="DAC"/>
+		<video screen="raster" orientation="vertical" width="224" height="256" aspectx="3" aspecty="4" refresh="60.000000"/>
+		<sound channels="1"/>
+		<input players="2" control="joy8way" buttons="3" coins="2" tilt="yes"/>
+		<dipswitch name="Bonus Life">
+			<dipvalue name="?? 0"/>
+			<dipvalue name="?? 1"/>
+			<dipvalue name="?? 2"/>
+			<dipvalue name="?? 3" default="yes"/>
+		</dipswitch>
+		<dipswitch name="Free Play">
+			<dipvalue name="Off" default="yes"/>
+			<dipvalue name="On"/>
+		</dipswitch>
+		<dipswitch name="Lives">
+			<dipvalue name="2"/>
+			<dipvalue name="3" default="yes"/>
+			<dipvalue name="4"/>
+			<dipvalue name="5"/>
+		</dipswitch>
+		<dipswitch name="Unused">
+			<dipvalue name="Off" default="yes"/>
+			<dipvalue name="On"/>
+		</dipswitch>
+		<dipswitch name="Flip Screen">
+			<dipvalue name="Off" default="yes"/>
+			<dipvalue name="On"/>
+		</dipswitch>
+		<dipswitch name="Cabinet">
+			<dipvalue name="Upright" default="yes"/>
+			<dipvalue name="Cocktail"/>
+		</dipswitch>
+		<dipswitch name="Coin A">
+			<dipvalue name="9 Coins/1 Credit"/>
+			<dipvalue name="8 Coins/1 Credit"/>
+			<dipvalue name="7 Coins/1 Credit"/>
+			<dipvalue name="6 Coins/1 Credit"/>
+			<dipvalue name="5 Coins/1 Credit"/>
+			<dipvalue name="4 Coins/1 Credit"/>
+			<dipvalue name="3 Coins/1 Credit"/>
+			<dipvalue name="2 Coins/1 Credit"/>
+			<dipvalue name="1 Coin/1 Credit" default="yes"/>
+			<dipvalue name="1 Coin/2 Credits"/>
+			<dipvalue name="1 Coin/3 Credits"/>
+			<dipvalue name="1 Coin/4 Credits"/>
+			<dipvalue name="1 Coin/5 Credits"/>
+			<dipvalue name="1 Coin/6 Credits"/>
+			<dipvalue name="1 Coin/7 Credits"/>
+			<dipvalue name="1 Coin/8 Credits"/>
+		</dipswitch>
+		<dipswitch name="Coin B">
+			<dipvalue name="9 Coins/1 Credit"/>
+			<dipvalue name="8 Coins/1 Credit"/>
+			<dipvalue name="7 Coins/1 Credit"/>
+			<dipvalue name="6 Coins/1 Credit"/>
+			<dipvalue name="5 Coins/1 Credit"/>
+			<dipvalue name="4 Coins/1 Credit"/>
+			<dipvalue name="3 Coins/1 Credit"/>
+			<dipvalue name="2 Coins/1 Credit"/>
+			<dipvalue name="1 Coin/1 Credit" default="yes"/>
+			<dipvalue name="1 Coin/2 Credits"/>
+			<dipvalue name="1 Coin/3 Credits"/>
+			<dipvalue name="1 Coin/4 Credits"/>
+			<dipvalue name="1 Coin/5 Credits"/>
+			<dipvalue name="1 Coin/6 Credits"/>
+			<dipvalue name="1 Coin/7 Credits"/>
+			<dipvalue name="1 Coin/8 Credits"/>
+		</dipswitch>
+		<dipswitch name="Unknown">
+			<dipvalue name="0" default="yes"/>
+			<dipvalue name="1"/>
+			<dipvalue name="2"/>
+			<dipvalue name="3"/>
+		</dipswitch>
+		<dipswitch name="Unused">
+			<dipvalue name="Off" default="yes"/>
+			<dipvalue name="On"/>
+		</dipswitch>
+		<dipswitch name="Demo Sounds">
+			<dipvalue name="Off"/>
+			<dipvalue name="On" default="yes"/>
+		</dipswitch>
+		<dipswitch name="Coinage Display">
+			<dipvalue name="No"/>
+			<dipvalue name="Yes" default="yes"/>
+		</dipswitch>
+		<dipswitch name="Copyright">
+			<dipvalue name="Taito Corporation" default="yes"/>
+			<dipvalue name="Taito Corp. 1985"/>
+		</dipswitch>
+		<dipswitch name="Invulnerability (Cheat)">
+			<dipvalue name="Off" default="yes"/>
+			<dipvalue name="On"/>
+		</dipswitch>
+		<dipswitch name="Coin Slots">
+			<dipvalue name="1"/>
+			<dipvalue name="2" default="yes"/>
+		</dipswitch>
+		<driver status="good" color="imperfect" sound="imperfect" graphic="good" palettesize="512"/>
+	</game>
 	<game name="m660" sourcefile="tsamurai.c">
 		<description>Mission 660 (US)</description>
 		<year>1986</year>
@@ -94520,7 +94743,7 @@
 		<manufacturer>Taito Corporation Japan</manufacturer>
 		<rom name="a75_01-1.rom" size="32768" crc="5bcda3b0" sha1="52cadd38b5f8e8856f007a9c602d6b508f30be65" region="cpu1" offset="0"/>
 		<rom name="a75_11.rom" size="32768" crc="eafd7191" sha1="d2f8843b716718b1de209e97a874e8ce600f3f87" region="cpu1" offset="8000"/>
-		<rom name="arkanoid.uc" size="2048" crc="515d77b6" sha1="a302937683d11f663abd56a2fd7c174374e4d7fb" region="cpu2" offset="0"/>
+		<rom name="a75__06.ic14" size="2048" crc="0be83647" sha1="625fd1e6061123df612f115ef14a06cd6009f5d1" region="cpu2" offset="0"/>
 		<rom name="a75_03.rom" size="32768" crc="038b74ba" sha1="ac053cc4908b4075f918748b89570e07a0ba5116" region="gfx1" dispose="yes" offset="0"/>
 		<rom name="a75_04.rom" size="32768" crc="71fae199" sha1="5d253c46ccf4cd2976a5fb8b8713f0f345443d06" region="gfx1" dispose="yes" offset="8000"/>
 		<rom name="a75_05.rom" size="32768" crc="c76374e2" sha1="7520dd48de20db60a2038f134dcaa454988e7874" region="gfx1" dispose="yes" offset="10000"/>
@@ -94528,7 +94751,7 @@
 		<rom name="08.bpr" size="512" crc="abb002fb" sha1="c14f56b8ef103600862e7930709d293b0aa97a73" region="proms" offset="200"/>
 		<rom name="09.bpr" size="512" crc="a7c6c277" sha1="adaa003dcd981576ea1cc5f697d709b2d6b2ea29" region="proms" offset="400"/>
 		<chip type="cpu" name="Z80" clock="6000000"/>
-		<chip type="cpu" name="M68705" clock="500000"/>
+		<chip type="cpu" name="M68705" clock="3000000"/>
 		<chip type="audio" name="AY-3-8910" clock="1500000"/>
 		<video screen="raster" orientation="vertical" width="224" height="256" aspectx="3" aspecty="4" refresh="60.000000"/>
 		<sound channels="1"/>
@@ -94569,7 +94792,7 @@
 		<manufacturer>Taito America Corporation (Romstar license)</manufacturer>
 		<rom name="a75-19.bin" size="32768" crc="d3ad37d7" sha1="a172a1ef5bb83ee2d8ed2842ef8968af19ad411e" region="cpu1" offset="0"/>
 		<rom name="a75-18.bin" size="32768" crc="cdc08301" sha1="05f54353cc8333af14fa985a2764960e20e8161a" region="cpu1" offset="8000"/>
-		<rom name="arknoidu.uc" size="2048" crc="de518e47" sha1="b8eddd1c566505fb69e3d1207c7a9720dfb9f503" region="cpu2" status="baddump" offset="0"/>
+		<rom name="a75__20.ic14" size="2048" crc="3994ee92" sha1="31f6577956f49ba0b0705b490ce3254033795552" region="cpu2" offset="0"/>
 		<rom name="a75_03.rom" merge="a75_03.rom" size="32768" crc="038b74ba" sha1="ac053cc4908b4075f918748b89570e07a0ba5116" region="gfx1" dispose="yes" offset="0"/>
 		<rom name="a75_04.rom" merge="a75_04.rom" size="32768" crc="71fae199" sha1="5d253c46ccf4cd2976a5fb8b8713f0f345443d06" region="gfx1" dispose="yes" offset="8000"/>
 		<rom name="a75_05.rom" merge="a75_05.rom" size="32768" crc="c76374e2" sha1="7520dd48de20db60a2038f134dcaa454988e7874" region="gfx1" dispose="yes" offset="10000"/>
@@ -94577,7 +94800,7 @@
 		<rom name="08.bpr" merge="08.bpr" size="512" crc="abb002fb" sha1="c14f56b8ef103600862e7930709d293b0aa97a73" region="proms" offset="200"/>
 		<rom name="09.bpr" merge="09.bpr" size="512" crc="a7c6c277" sha1="adaa003dcd981576ea1cc5f697d709b2d6b2ea29" region="proms" offset="400"/>
 		<chip type="cpu" name="Z80" clock="6000000"/>
-		<chip type="cpu" name="M68705" clock="500000"/>
+		<chip type="cpu" name="M68705" clock="3000000"/>
 		<chip type="audio" name="AY-3-8910" clock="1500000"/>
 		<video screen="raster" orientation="vertical" width="224" height="256" aspectx="3" aspecty="4" refresh="60.000000"/>
 		<sound channels="1"/>
@@ -94618,7 +94841,7 @@
 		<manufacturer>Taito America Corporation (Romstar license)</manufacturer>
 		<rom name="a75_01-1.rom" merge="a75_01-1.rom" size="32768" crc="5bcda3b0" sha1="52cadd38b5f8e8856f007a9c602d6b508f30be65" region="cpu1" offset="0"/>
 		<rom name="a7510.bin" size="32768" crc="a1769e15" sha1="fbb45731246a098b29eb08de5d63074b496aaaba" region="cpu1" offset="8000"/>
-		<rom name="arkanoid.uc" merge="arkanoid.uc" size="2048" crc="515d77b6" sha1="a302937683d11f663abd56a2fd7c174374e4d7fb" region="cpu2" offset="0"/>
+		<rom name="a75__06.ic14" merge="a75__06.ic14" size="2048" crc="0be83647" sha1="625fd1e6061123df612f115ef14a06cd6009f5d1" region="cpu2" offset="0"/>
 		<rom name="a75_03.rom" merge="a75_03.rom" size="32768" crc="038b74ba" sha1="ac053cc4908b4075f918748b89570e07a0ba5116" region="gfx1" dispose="yes" offset="0"/>
 		<rom name="a75_04.rom" merge="a75_04.rom" size="32768" crc="71fae199" sha1="5d253c46ccf4cd2976a5fb8b8713f0f345443d06" region="gfx1" dispose="yes" offset="8000"/>
 		<rom name="a75_05.rom" merge="a75_05.rom" size="32768" crc="c76374e2" sha1="7520dd48de20db60a2038f134dcaa454988e7874" region="gfx1" dispose="yes" offset="10000"/>
@@ -94626,7 +94849,7 @@
 		<rom name="08.bpr" merge="08.bpr" size="512" crc="abb002fb" sha1="c14f56b8ef103600862e7930709d293b0aa97a73" region="proms" offset="200"/>
 		<rom name="09.bpr" merge="09.bpr" size="512" crc="a7c6c277" sha1="adaa003dcd981576ea1cc5f697d709b2d6b2ea29" region="proms" offset="400"/>
 		<chip type="cpu" name="Z80" clock="6000000"/>
-		<chip type="cpu" name="M68705" clock="500000"/>
+		<chip type="cpu" name="M68705" clock="3000000"/>
 		<chip type="audio" name="AY-3-8910" clock="1500000"/>
 		<video screen="raster" orientation="vertical" width="224" height="256" aspectx="3" aspecty="4" refresh="60.000000"/>
 		<sound channels="1"/>
@@ -94667,7 +94890,7 @@
 		<manufacturer>Taito Corporation</manufacturer>
 		<rom name="a75-21.rom" size="32768" crc="bf0455fc" sha1="250522b84b9f491c3f4efc391bf6aa6124361369" region="cpu1" offset="0"/>
 		<rom name="a75-22.rom" size="32768" crc="3a2688d3" sha1="9633a661352def3d85f95ca830f6d761b0b5450e" region="cpu1" offset="8000"/>
-		<rom name="arknoidj.uc" size="2048" crc="0a4abef6" sha1="fdce0b7a2eab7fd4f1f4fc3b93120b1ebc16078e" region="cpu2" status="baddump" offset="0"/>
+		<rom name="a75__23.ic14" size="2048" crc="35938431" sha1="04c6a888d967af0ceba06ab3cdd2670fe3bca396" region="cpu2" offset="0"/>
 		<rom name="a75_03.rom" merge="a75_03.rom" size="32768" crc="038b74ba" sha1="ac053cc4908b4075f918748b89570e07a0ba5116" region="gfx1" dispose="yes" offset="0"/>
 		<rom name="a75_04.rom" merge="a75_04.rom" size="32768" crc="71fae199" sha1="5d253c46ccf4cd2976a5fb8b8713f0f345443d06" region="gfx1" dispose="yes" offset="8000"/>
 		<rom name="a75_05.rom" merge="a75_05.rom" size="32768" crc="c76374e2" sha1="7520dd48de20db60a2038f134dcaa454988e7874" region="gfx1" dispose="yes" offset="10000"/>
@@ -94675,7 +94898,7 @@
 		<rom name="08.bpr" merge="08.bpr" size="512" crc="abb002fb" sha1="c14f56b8ef103600862e7930709d293b0aa97a73" region="proms" offset="200"/>
 		<rom name="09.bpr" merge="09.bpr" size="512" crc="a7c6c277" sha1="adaa003dcd981576ea1cc5f697d709b2d6b2ea29" region="proms" offset="400"/>
 		<chip type="cpu" name="Z80" clock="6000000"/>
-		<chip type="cpu" name="M68705" clock="500000"/>
+		<chip type="cpu" name="M68705" clock="3000000"/>
 		<chip type="audio" name="AY-3-8910" clock="1500000"/>
 		<video screen="raster" orientation="vertical" width="224" height="256" aspectx="3" aspecty="4" refresh="60.000000"/>
 		<sound channels="1"/>
@@ -94726,7 +94949,7 @@
 		<rom name="08.bpr" merge="08.bpr" size="512" crc="abb002fb" sha1="c14f56b8ef103600862e7930709d293b0aa97a73" region="proms" offset="200"/>
 		<rom name="09.bpr" merge="09.bpr" size="512" crc="a7c6c277" sha1="adaa003dcd981576ea1cc5f697d709b2d6b2ea29" region="proms" offset="400"/>
 		<chip type="cpu" name="Z80" clock="6000000"/>
-		<chip type="cpu" name="M68705" clock="500000"/>
+		<chip type="cpu" name="M68705" clock="3000000"/>
 		<chip type="audio" name="AY-3-8910" clock="1500000"/>
 		<video screen="raster" orientation="vertical" width="224" height="256" aspectx="3" aspecty="4" refresh="60.000000"/>
 		<sound channels="1"/>
@@ -95063,7 +95286,7 @@
 		<manufacturer>Taito America Corporation (Romstar license)</manufacturer>
 		<rom name="t_ark1.bin" size="32768" crc="e3b8faf5" sha1="4c09478fa41881fa89ee6afb676aeb780f17ac2e" region="cpu1" offset="0"/>
 		<rom name="t_ark2.bin" size="32768" crc="326aca4d" sha1="5a194b7a0361236d471b24905dc6434372f81252" region="cpu1" offset="8000"/>
-		<rom name="arkatour.uc" size="2048" crc="d3249559" sha1="b1542764450016614e9e03cedd6a2f1e59961789" region="cpu2" status="baddump" offset="0"/>
+		<rom name="a75__32.ic14" size="2048" crc="8c20d15c" sha1="912996bf08de318e19dc420261f554a09dacd443" region="cpu2" offset="0"/>
 		<rom name="t_ark3.bin" size="32768" crc="5ddea3cf" sha1="58f16515898b7cc2697bf7663a60d9ca0db6da95" region="gfx1" dispose="yes" offset="0"/>
 		<rom name="t_ark4.bin" size="32768" crc="5fcf2e85" sha1="f721f0afb0550cc64bff26681856a7576398d9b5" region="gfx1" dispose="yes" offset="8000"/>
 		<rom name="t_ark5.bin" size="32768" crc="7b76b192" sha1="a68aa08717646a6c322cf3455df07f50df9e9f33" region="gfx1" dispose="yes" offset="10000"/>
@@ -95071,7 +95294,7 @@
 		<rom name="08.bpr" merge="08.bpr" size="512" crc="abb002fb" sha1="c14f56b8ef103600862e7930709d293b0aa97a73" region="proms" offset="200"/>
 		<rom name="09.bpr" merge="09.bpr" size="512" crc="a7c6c277" sha1="adaa003dcd981576ea1cc5f697d709b2d6b2ea29" region="proms" offset="400"/>
 		<chip type="cpu" name="Z80" clock="6000000"/>
-		<chip type="cpu" name="M68705" clock="500000"/>
+		<chip type="cpu" name="M68705" clock="3000000"/>
 		<chip type="audio" name="AY-3-8910" clock="1500000"/>
 		<video screen="raster" orientation="vertical" width="224" height="256" aspectx="3" aspecty="4" refresh="60.000000"/>
 		<sound channels="1"/>
@@ -105076,6 +105299,35 @@
 			<dipvalue name="On"/>
 		</dipswitch>
 		<driver status="preliminary" color="good" sound="good" graphic="good" palettesize="8192"/>
+	</game>
+	<game name="galastrm" sourcefile="galastrm.c">
+		<description>Galactic Storm (Japan)</description>
+		<year>1992</year>
+		<manufacturer>Taito Corporation</manufacturer>
+		<rom name="c99_15.ic105" size="262144" crc="7eae8efd" sha1="6bbb3da697dfcd93337b53895678e2a4ff2de457" region="cpu1" offset="0"/>
+		<rom name="c99_12.ic102" size="262144" crc="e059d1ee" sha1="560951f95f270f0559b5289dda7f4ba74538cfcb" region="cpu1" offset="1"/>
+		<rom name="c99_13.ic103" size="262144" crc="885fcb35" sha1="be10e109c461c1f776e98efa1b2a4d588aa0c41c" region="cpu1" offset="2"/>
+		<rom name="c99_14.ic104" size="262144" crc="457ef6b1" sha1="06c2613d46addacd380a0f2413cd795b17ac9474" region="cpu1" offset="3"/>
+		<rom name="c99_23.ic8" size="131072" crc="5718ee92" sha1="33cfa60c5bceb1525498f27b598067d2dc620431" region="cpu2" offset="100000"/>
+		<rom name="c99_22.ic7" size="131072" crc="b90f7c42" sha1="e2fa9ee10ad61ae1a672c3357c0072b79ec7fbcb" region="cpu2" offset="100001"/>
+		<rom name="c99-06.ic2" size="1048576" crc="812ed3ae" sha1="775904dd42643d0e3a30890590d5f8eac1fe78db" region="gfx1" dispose="yes" offset="0"/>
+		<rom name="c99-05.ic1" size="1048576" crc="a91ffba4" sha1="467af9646ddad5fbb520b6bc13517ed4deacf479" region="gfx1" dispose="yes" offset="1"/>
+		<rom name="c99-02.ic50" size="1048576" crc="81e9fc6f" sha1="4495a7d130b755b5a48eaa814d884d6bb8243bcb" region="gfx2" dispose="yes" offset="0"/>
+		<rom name="c99-01.ic51" size="1048576" crc="9dda1267" sha1="c639ba064496dcadf5f1e55332a12bb442e9dc86" region="gfx2" dispose="yes" offset="1"/>
+		<rom name="c99-04.ic66" size="1048576" crc="a681760f" sha1="23d4fc7eb778c8a25c4bc7cee1d0c8cdd828a996" region="gfx2" dispose="yes" offset="2"/>
+		<rom name="c99-03.ic67" size="1048576" crc="a2807a27" sha1="977e395ea2ab2fb82807d3cf5fe5f1dbbde99da0" region="gfx2" dispose="yes" offset="3"/>
+		<rom name="c99-11.ic90" size="524288" crc="26a6926c" sha1="918860e2829131e9ecfe983b2ae3e49e1c9ecd72" region="user1" offset="0"/>
+		<rom name="c99-08.ic3" size="1048576" crc="fedb4187" sha1="83563e4af795a0dfeb261a62c31b6fed72f45a4d" region="sound1" soundonly="yes" offset="0"/>
+		<rom name="c99-09.ic4" size="1048576" crc="ba70b86b" sha1="ffbb9547d6b6e47a3ef23206b5f40c57f3ea7619" region="sound1" soundonly="yes" offset="200000"/>
+		<rom name="c99-10.ic5" size="1048576" crc="da016f1e" sha1="581ef158c6f6576618dd75429b1d3aa92cd3581d" region="sound1" soundonly="yes" offset="400000"/>
+		<rom name="c99-07.ic2" size="1048576" crc="4cc3136f" sha1="d9d7556bbe6af161fa0651b1fbd72e7dbf0a8e82" region="sound1" soundonly="yes" offset="680000"/>
+		<chip type="cpu" name="68EC020" clock="16000000"/>
+		<chip type="cpu" soundonly="yes" name="68000" clock="16000000"/>
+		<chip type="audio" name="ES5505" clock="15238050"/>
+		<video screen="raster" orientation="horizontal" width="320" height="232" aspectx="4" aspecty="3" refresh="60.000000"/>
+		<sound channels="2"/>
+		<input players="1" control="stick" buttons="4" coins="2" service="yes"/>
+		<driver status="good" color="good" sound="good" graphic="imperfect" palettesize="4096"/>
 	</game>
 	<game name="gunbustr" sourcefile="gunbustr.c">
 		<description>Gunbuster (Japan)</description>
@@ -158526,6 +158778,26 @@
 		<input players="2" control="joy8way" buttons="4" coins="2" service="yes"/>
 		<driver status="good" color="good" sound="good" graphic="good" palettesize="4096"/>
 	</game>
+	<game name="fixfelc2" sourcefile="cps2.c">
+		<description>Fix-It Felix Jr. (CPS2)</description>
+		<year>2026</year>
+		<manufacturer>hack</manufacturer>
+		<rom name="ffc2.03" size="524288" crc="8f71b72c" region="cpu1" offset="0"/>
+		<rom name="ffc2.13m" size="3145728" crc="b3271d50" region="gfx1" offset="0"/>
+		<rom name="ffc2.15m" size="3145728" crc="81259fd2" region="gfx1" offset="2"/>
+		<rom name="ffc2.17m" size="3145728" crc="d2e18d6c" region="gfx1" offset="4"/>
+		<rom name="ffc2.19m" size="3145728" crc="9df91c33" region="gfx1" offset="6"/>
+		<rom name="ffc2.01" size="131072" crc="90990a4c" region="cpu2" offset="0"/>
+		<rom name="ffc2.11m" size="4194304" crc="7a0d6f51" region="sound1" offset="0"/>
+		<rom name="fixfelc2.key" size="20" crc="2cf772b0" region="user5" offset="0"/>
+		<chip type="cpu" name="68000" clock="11800000"/>
+		<chip type="cpu" name="Z80" clock="8000000"/>
+		<chip type="audio" name="QSound" clock="4000000"/>
+		<video screen="raster" orientation="vertical" width="224" height="384" aspectx="3" aspecty="4" refresh="59.633331"/>
+		<sound channels="2"/>
+		<input players="2" control="joy8way" buttons="2" coins="2" service="yes"/>
+		<driver status="good" color="good" sound="good" graphic="good" palettesize="4096"/>
+	</game>
 	<game name="megaman2" sourcefile="cps2.c">
 		<description>Mega Man 2: The Power Fighters (USA 960708)</description>
 		<year>1996</year>
@@ -161073,6 +161345,54 @@
 			<dipvalue name="4:3"/>
 			<dipvalue name="112:81"/>
 		</dipswitch>
+		<driver status="good" color="good" sound="good" graphic="good" palettesize="4096"/>
+	</game>
+	<game name="vsav2e" sourcefile="cps2.c" cloneof="vsav2" romof="vsav2">
+		<description>Darkstalkers 3 (Vampire Savior 2 full roster English bootleg)</description>
+		<year>2026</year>
+		<manufacturer>bootleg</manufacturer>
+		<rom name="vs2e.03" size="524288" crc="76bf9e56" sha1="e2b16f269fb4acb1c7c87fe53543420c0e3f9880" region="cpu1" offset="0"/>
+		<rom name="vs2e.04" size="524288" crc="0ad08ba6" sha1="a1f92bfd5a40605941f8b0e6a64bc2c4e1f1ab94" region="cpu1" offset="80000"/>
+		<rom name="vs2e.05" size="524288" crc="3aebcf30" sha1="00fcc6fe462e50c5839785ca4142854e5c586c45" region="cpu1" offset="100000"/>
+		<rom name="vs2e.06" size="524288" crc="0c980964" sha1="dcb11de06b83c10bc71f3520d11a7d243b74905f" region="cpu1" offset="180000"/>
+		<rom name="vs2e.07" merge="vs2j.07" size="524288" crc="8f885809" sha1="69dac07e1f483b6478f792d20a137d6a081fbea3" region="cpu1" offset="200000"/>
+		<rom name="vs2e.08" size="524288" crc="e2f2729b" sha1="03fafe968b8a38b1553b1315eba26576bb580054" region="cpu1" offset="280000"/>
+		<rom name="vs2e.09" merge="vs2j.09" size="524288" crc="fac3c217" sha1="0e9dd54e401e6d7c4fe81107ffd27e42ca810fcb" region="cpu1" offset="300000"/>
+		<rom name="vs2e.10" size="524288" crc="9eba6cd0" sha1="0c792635f7b879fa84d4f619b4fa8eac20bddb71" region="cpu1" offset="380000"/>
+		<rom name="vs2e.10x" size="2097152" crc="52f43760" sha1="21d76b0a9ad13d8bde1939b8e2f4cce0d146002a" region="cpu1" offset="400000"/>
+		<rom name="vs2.13m" merge="vs2.13m" size="4194304" crc="5c852f52" sha1="528ce7fc9a0451e2e2d221dbf5e4a5796584e053" region="gfx1" offset="0"/>
+		<rom name="vs2.15m" merge="vs2.15m" size="4194304" crc="a20f58af" sha1="e873ad3e0fc8a06a5029113faf991f5c1b765316" region="gfx1" offset="2"/>
+		<rom name="vs2.17m" merge="vs2.17m" size="4194304" crc="39db59ad" sha1="da94f1529da82a6bf2129f51548412e1ab2b001a" region="gfx1" offset="4"/>
+		<rom name="vs2.19m" merge="vs2.19m" size="4194304" crc="00c763a7" sha1="0ff528e12e255ebf699101ac71f05b1f6bef7165" region="gfx1" offset="6"/>
+		<rom name="vs2.14m" merge="vs2.14m" size="4194304" crc="cd09bd63" sha1="e582b20a948ae54f52590496051688dbfae2bc9c" region="gfx1" offset="1000000"/>
+		<rom name="vs2.16m" merge="vs2.16m" size="4194304" crc="e0182c15" sha1="a924d53ab39f4d85173bdb92a197dde2db0dc3f7" region="gfx1" offset="1000002"/>
+		<rom name="vs2.18m" merge="vs2.18m" size="4194304" crc="778dc4f6" sha1="8d0cd1c387b4b6ac7f92bb2e5a25983856328cdc" region="gfx1" offset="1000004"/>
+		<rom name="vs2.20m" merge="vs2.20m" size="4194304" crc="605d9d1d" sha1="99bc27557741527ca678d7b6307164bc04ebedc6" region="gfx1" offset="1000006"/>
+		<rom name="vs2e.21m" size="4194304" crc="f3eeb85d" sha1="49eae092485f2c9ba0298f53c9f75fdd8b70a12c" region="gfx1" offset="2000000"/>
+		<rom name="vs2e.23m" size="4194304" crc="127630a1" sha1="0efa3f0c80d53eebf36ac0c5c024bffdaf06d5a3" region="gfx1" offset="2000002"/>
+		<rom name="vs2e.25m" size="4194304" crc="063dab5c" sha1="79abc6d45d89d43df8e04e3e0a1b2123605da9b0" region="gfx1" offset="2000004"/>
+		<rom name="vs2e.27m" size="4194304" crc="0bdbceeb" sha1="9480cb9e95b901d5732b773836bfb29728f5f021" region="gfx1" offset="2000006"/>
+		<rom name="vs2.14m" merge="vs2.14m" size="4194304" crc="cd09bd63" sha1="e582b20a948ae54f52590496051688dbfae2bc9c" region="gfx1" offset="3000000"/>
+		<rom name="vs2.16m" merge="vs2.16m" size="4194304" crc="e0182c15" sha1="a924d53ab39f4d85173bdb92a197dde2db0dc3f7" region="gfx1" offset="3000002"/>
+		<rom name="vs2.18m" merge="vs2.18m" size="4194304" crc="778dc4f6" sha1="8d0cd1c387b4b6ac7f92bb2e5a25983856328cdc" region="gfx1" offset="3000004"/>
+		<rom name="vs2.20m" merge="vs2.20m" size="4194304" crc="605d9d1d" sha1="99bc27557741527ca678d7b6307164bc04ebedc6" region="gfx1" offset="3000006"/>
+		<rom name="vs2e.29m" size="4194304" crc="5ca0f8f4" sha1="af98dbb20579285e32c73bdbbd4b01d46dde7e70" region="gfx1" offset="4000000"/>
+		<rom name="vs2e.31m" size="4194304" crc="3aeb2bcf" sha1="1b90864b9e4b2e3087997628b724f95431a3dfb2" region="gfx1" offset="4000002"/>
+		<rom name="vs2e.33m" size="4194304" crc="2282860f" sha1="47ed13698c8afd9f284114fa6629e8cf8abfda37" region="gfx1" offset="4000004"/>
+		<rom name="vs2e.35m" size="4194304" crc="538826e0" sha1="ca7593de626bb4683df05152d6bdaf783ddd1053" region="gfx1" offset="4000006"/>
+		<rom name="vs2e.01" size="131072" crc="8542bb26" sha1="b3f9e2b47077a5f72d8ff36fee65ac104075f6c0" region="cpu2" offset="0"/>
+		<rom name="vs2e.02" size="163840" crc="a56854de" sha1="98ca2d9a1f654154d13d983d36ccdf271af3c951" region="cpu2" offset="28000"/>
+		<rom name="vs2.11m" merge="vs2.11m" size="4194304" crc="d67e47b7" sha1="15a3f6779eccb10551ed94edf7e6e406a79b3de7" region="sound1" offset="0"/>
+		<rom name="vs2.12m" merge="vs2.12m" size="4194304" crc="6d020a14" sha1="e98f862fac1e357c90949768bb2646263d9981a0" region="sound1" offset="400000"/>
+		<rom name="vh2.11m" size="4194304" crc="38922efd" sha1="8cfb36bdce3a524d0a81fec12ca0cba82222fa30" region="sound1" offset="800000"/>
+		<rom name="vh2.12m" size="4194304" crc="6e2430af" sha1="b475faf943bec4171ba0130f287e1948743ca273" region="sound1" offset="c00000"/>
+		<rom name="phoenix.key" size="20" crc="2cf772b0" sha1="eff33c65a4f3862c231f9e4d6fefa7b34398dbf2" region="user5" offset="0"/>
+		<chip type="cpu" name="68000" clock="11800000"/>
+		<chip type="cpu" name="Z80" clock="8000000"/>
+		<chip type="audio" name="QSound" clock="4000000"/>
+		<video screen="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3" refresh="59.633331"/>
+		<sound channels="2"/>
+		<input players="2" control="joy8way" buttons="6" coins="2" service="yes"/>
 		<driver status="good" color="good" sound="good" graphic="good" palettesize="4096"/>
 	</game>
 	<game name="jyangoku" sourcefile="cps2.c">
@@ -167943,39 +168263,6 @@
 		</dipswitch>
 		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
 	</game>
-	<game name="jdreddb" sourcefile="zn.c" cloneof="jdredd" romof="jdredd">
-		<description>Judge Dredd (Rev B Nov. 26 1997)</description>
-		<year>1996</year>
-		<manufacturer>Acclaim</manufacturer>
-		<rom name="m534002c-15.ic353" merge="m534002c-15.ic353" size="524288" crc="8d8d0764" sha1="7ee83d317190bb1cef2f8f01c81eaaae47150ebb" region="user3" offset="0"/>
-		<rom name="ac01.ic652" merge="ac01.ic652" size="8" crc="c425eaf5" sha1="decf77ab50f7f58c641c3214a11647924f3a8998" region="user4" offset="0"/>
-		<rom name="9e54_11-21-97_1566_u_36.u36" merge="9e54_01-16-98_1566_u_36.u36" size="131072" crc="37addbf9" sha1="a4061a1ba9e230f080f0bfea69bf77efe9264a92" region="user1" offset="1"/>
-		<rom name="79d3_11-21-97_1565_u_35.u35" merge="79d3_01-16-98_1565_u_35.u35" size="131072" crc="c1e17191" sha1="82901439b1a51b9aadb4df4b9d944f26697a1460" region="user1" offset="0"/>
-		<rom name="ac02" merge="ac02" size="8" crc="1412d475" sha1="c2f62232a261870f58353d09dc0d6ce2ad17a729" region="user5" offset="0"/>
-		<disk name="jdreddb" sha1="20f696fa6e1fbf97793bac2a794631c5dd4fb39a" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="16934400"/>
-		<chip type="audio" name="PSX SPU"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="lightgun" buttons="2" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Freeze">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
 	<game name="nbajamex" sourcefile="zn.c" romof="coh1000a">
 		<description>NBA Jam Extreme (ver. 1.10I)</description>
 		<year>1996</year>
@@ -168748,1565 +169035,6 @@
 		<dipswitch name="Test Mode">
 			<dipvalue name="Off" default="yes"/>
 			<dipvalue name="On"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="chaoshea" sourcefile="zn.c" romof="coh3002t">
-		<description>Chaos Heat (V2.09O 1998/10/02 17:00)</description>
-		<year>1998</year>
-		<manufacturer>Taito</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30" sha1="78361f46fa7186d5058937c86c66247a86b1257f" region="user2" offset="0"/>
-		<disk name="chaosheat" sha1="c13b7d7025eee05f1f696d108801c7bafb3f1356" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off" default="yes"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="chaosheaj" sourcefile="zn.c" cloneof="chaoshea" romof="chaoshea">
-		<description>Chaos Heat (V2.08J 1998/09/25 17:00)</description>
-		<year>1998</year>
-		<manufacturer>Taito</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30" sha1="78361f46fa7186d5058937c86c66247a86b1257f" region="user2" offset="0"/>
-		<disk name="chaosheatj" sha1="2f211ac08675ea8ec33c7659a13951db94eaa627" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off" default="yes"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="raycris" sourcefile="zn.c" romof="coh3002t">
-		<description>RayCrisis (V2.03O 1998/11/15 15:43)</description>
-		<year>1998</year>
-		<manufacturer>Taito</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30" sha1="78361f46fa7186d5058937c86c66247a86b1257f" region="user2" offset="0"/>
-		<disk name="raycris" sha1="9d255710c87c3286542d357820d828807cc6ca07" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off" default="yes"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="raycrisj" sourcefile="zn.c" cloneof="raycris" romof="raycris">
-		<description>RayCrisis (V2.03J 1998/11/15 15:43)</description>
-		<year>1998</year>
-		<manufacturer>Taito</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30" sha1="78361f46fa7186d5058937c86c66247a86b1257f" region="user2" offset="0"/>
-		<disk name="raycrisj" sha1="015cb0e6c4421cc38809de28c4793b4491386aee" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off" default="yes"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="spuzbobl" sourcefile="zn.c" romof="coh3002t">
-		<description>Super Puzzle Bobble (V2.05O 1999/2/24 18:00)</description>
-		<year>1999</year>
-		<manufacturer>Taito</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30" sha1="78361f46fa7186d5058937c86c66247a86b1257f" region="user2" offset="0"/>
-		<disk name="spuzbobl" sha1="1b1c72fb7e5656021485fefaef8f2ba48e2b4ea8" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off" default="yes"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="spuzboblj" sourcefile="zn.c" cloneof="spuzbobl" romof="spuzbobl">
-		<description>Super Puzzle Bobble (V2.04J 1999/2/17 02:10)</description>
-		<year>1999</year>
-		<manufacturer>Taito</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30" sha1="78361f46fa7186d5058937c86c66247a86b1257f" region="user2" offset="0"/>
-		<disk name="spuzbobj" sha1="dac433cf88543d2499bf797d7406b82ae4338726" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off" default="yes"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="gobyrc" sourcefile="zn.c" romof="coh3002t">
-		<description>Go By RC (V2.03O 1999/05/25 13:31)</description>
-		<year>1999</year>
-		<manufacturer>Taito</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30" sha1="78361f46fa7186d5058937c86c66247a86b1257f" region="user2" offset="0"/>
-		<disk name="gobyrc" sha1="0bee1f495fc8b033fd56aad9260ae94abb35eb58" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="1" control="paddle" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off" default="yes"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="rcdego" sourcefile="zn.c" cloneof="gobyrc" romof="gobyrc">
-		<description>RC De Go (V2.03J 1999/05/22 19:29)</description>
-		<year>1999</year>
-		<manufacturer>Taito</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30" sha1="78361f46fa7186d5058937c86c66247a86b1257f" region="user2" offset="0"/>
-		<disk name="rcdego" sha1="9e177f2a3954cfea0c8c5a288e116324d10f5dd1" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="1" control="paddle" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off" default="yes"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="flipmaze" sourcefile="zn.c" romof="coh3002t">
-		<description>Flip Maze (V2.04J 1999/09/02 20:00)</description>
-		<year>1999</year>
-		<manufacturer>MOSS / Taito</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30" sha1="78361f46fa7186d5058937c86c66247a86b1257f" region="user2" offset="0"/>
-		<disk name="flipmaze" sha1="423b6c06f4f2d9a608ce20b61a3ac11687d22c40" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off" default="yes"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="mawasunda" sourcefile="zn.c" romof="coh1002t">
-		<description>Mawasunda!! (V2.08J 2000/02/01 11:02:54)</description>
-		<year>2000</year>
-		<manufacturer>Taito</manufacturer>
-		<rom name="m534002c-14.ic353" merge="m534002c-14.ic353" size="524288" crc="e3f23b6e" sha1="e18907cf8c6ba54d96edba0a9a00487a90219e0d" region="user3" offset="0"/>
-		<rom name="tt01.ic652" merge="tt01.ic652" size="8" crc="daac13e7" sha1="96d94f2b06fb7ecd91454969f4959a583ffb9d5a" region="user4" offset="0"/>
-		<rom name="tt99.u17" merge="tt99.u17" size="8" crc="2989b6eb" sha1="89981ec68d30729c27d31f820cbfd0c23ed14a03" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="9100dbf2" sha1="9ce888bd2a7e575c8ca71d978cb85de22afb5660" region="user1" offset="0"/>
-		<disk name="e83-01__" sha1="ae5b14186905c93401ca65231dec43724df7957a" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="16934400"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="stick" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off" default="yes"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="shikigam" sourcefile="zn.c" romof="coh3002t">
-		<description>Shikigami no Shiro (V2.03J 2001/08/07 18:11)</description>
-		<year>2001</year>
-		<manufacturer>Alfa System / Taito</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30" sha1="78361f46fa7186d5058937c86c66247a86b1257f" region="user2" offset="0"/>
-		<disk name="shikigam" sha1="fa49a0bc47f5cb7c30d7e49e2c3696b21bafb840" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="vertical" width="480" height="640" aspectx="3" aspecty="4" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off" default="yes"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="shikigama" sourcefile="zn.c" cloneof="shikigam" romof="shikigam">
-		<description>Shikigami no Shiro - internal build (V1.02J 2001/09/27 18:45)</description>
-		<year>2001</year>
-		<manufacturer>Alfa System / Taito</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30" sha1="78361f46fa7186d5058937c86c66247a86b1257f" region="user2" offset="0"/>
-		<disk name="shikigama" sha1="a6fe194c86730963301be9710782ca4ac1bf3e8d" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="vertical" width="480" height="640" aspectx="3" aspecty="4" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off" default="yes"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="sianniv" sourcefile="zn.c" romof="coh3002t">
-		<description>Space Invaders Anniversary (V2.02J 2003/09/12 20:00)</description>
-		<year>2003</year>
-		<manufacturer>Taito</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30" sha1="78361f46fa7186d5058937c86c66247a86b1257f" region="user2" offset="0"/>
-		<disk name="sianniv" sha1="1e08b813190a9e1baf29bc16884172d6c8da7ae3" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="vertical" width="480" height="640" aspectx="3" aspecty="4" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off" default="yes"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="kollon" sourcefile="zn.c" romof="coh3002t">
-		<description>Kollon (V2.04JA 2003/11/01 12:00)</description>
-		<year>2003</year>
-		<manufacturer>CyberFront</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30" sha1="78361f46fa7186d5058937c86c66247a86b1257f" region="user2" offset="0"/>
-		<disk name="kollon" sha1="d8ea5b5b0ee99004b16ef89883e23de6c7ddd7ce" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off" default="yes"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="kollonc" sourcefile="zn.c" cloneof="kollon" romof="kollon">
-		<description>Kollon (V2.04JC 2003/11/01 12:00)</description>
-		<year>2003</year>
-		<manufacturer>CyberFront</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800.bin" size="1048576" crc="6225ec11" sha1="047852d456b6ff85f8e640887caa03cf3e63ffad" region="user2" offset="0"/>
-		<disk name="kollonc" sha1="ce62181659701cfb8f7c564870ab902be4d8e060" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto" default="yes"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="otenamih" sourcefile="zn.c" romof="coh3002t">
-		<description>Otenami Haiken (V2.04J 1999/02/01 18:00:00)</description>
-		<year>1999</year>
-		<manufacturer>Success</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30" sha1="78361f46fa7186d5058937c86c66247a86b1257f" region="user2" offset="0"/>
-		<disk name="otenamih" sha1="b3babe3a1876c43745616ee1e7d87276ce7dad0b" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off" default="yes"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="psyvaria" sourcefile="zn.c" romof="coh3002t">
-		<description>Psyvariar -Medium Unit- (V2.02O 2000/02/22 13:00)</description>
-		<year>2000</year>
-		<manufacturer>Success</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30" sha1="78361f46fa7186d5058937c86c66247a86b1257f" region="user2" offset="0"/>
-		<disk name="psyvaria" sha1="3c7fca5180356190a8bf94b22a847fdd2e6a4e13" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="vertical" width="480" height="640" aspectx="3" aspecty="4" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off" default="yes"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="psyvarij" sourcefile="zn.c" cloneof="psyvaria" romof="psyvaria">
-		<description>Psyvariar -Medium Unit- (V2.04J 2000/02/15 11:00)</description>
-		<year>2000</year>
-		<manufacturer>Success</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30" sha1="78361f46fa7186d5058937c86c66247a86b1257f" region="user2" offset="0"/>
-		<disk name="psyvarij" sha1="b981a42a10069322b77f7a268beae1d409b4156d" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="vertical" width="480" height="640" aspectx="3" aspecty="4" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off" default="yes"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="psyvarrv" sourcefile="zn.c" romof="coh3002t">
-		<description>Psyvariar -Revision- (V2.04J 2000/08/11 22:00)</description>
-		<year>2000</year>
-		<manufacturer>Success</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30" sha1="78361f46fa7186d5058937c86c66247a86b1257f" region="user2" offset="0"/>
-		<disk name="psyvarrv" sha1="277c4f52502bcd7acc1889840962ec80d56465f3" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="vertical" width="480" height="640" aspectx="3" aspecty="4" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off" default="yes"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="zokuoten" sourcefile="zn.c" romof="coh3002t">
-		<description>Zoku Otenamihaiken (V2.05J 2003/05/12 18:00)</description>
-		<year>2003</year>
-		<manufacturer>Success</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30" sha1="78361f46fa7186d5058937c86c66247a86b1257f" region="user2" offset="0"/>
-		<disk name="zokuoten" sha1="116e58c90f39a3c18ca6fe0216c998ba02c58814" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off" default="yes"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="zokuotena" sourcefile="zn.c" cloneof="zokuoten" romof="zokuoten">
-		<description>Zoku Otenamihaiken (V2.03J 2001/02/16 16:00)</description>
-		<year>2001</year>
-		<manufacturer>Success</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30" sha1="78361f46fa7186d5058937c86c66247a86b1257f" region="user2" offset="0"/>
-		<disk name="zokuotena" sha1="5ce13db00518f96af64935176c71ec68d2a51938" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off" default="yes"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="zooo" sourcefile="zn.c" romof="coh3002t">
-		<description>Zooo (V2.01JA 2004/04/13 12:00)</description>
-		<year>2004</year>
-		<manufacturer>Success</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30" sha1="78361f46fa7186d5058937c86c66247a86b1257f" region="user2" offset="0"/>
-		<disk name="zooo" sha1="e275b3141b2bc49142990e6b497a5394a314a30b" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off" default="yes"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="otenamhf" sourcefile="zn.c" romof="coh3002t">
-		<description>Otenami Haiken Final (V2.07JC 2005/04/20 15:36)</description>
-		<year>2005</year>
-		<manufacturer>Success / Warashi</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800.bin" merge="f35-01_m27c800.bin" size="1048576" crc="6225ec11" sha1="047852d456b6ff85f8e640887caa03cf3e63ffad" region="user2" offset="0"/>
-		<disk name="otenamhf" sha1="5b15c33bf401e5546d78e905f538513d6ffcf562" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto" default="yes"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="mahjngoh" sourcefile="zn.c" romof="coh3002t">
-		<description>Mahjong Oh (V2.06J 1999/11/23 08:52:22)</description>
-		<year>1999</year>
-		<manufacturer>Warashi / Mahjong Kobo / Taito</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30" sha1="78361f46fa7186d5058937c86c66247a86b1257f" region="user2" offset="0"/>
-		<disk name="mahjngoh" sha1="3ef1110d15582d7c0187438d7ad61765dd121cff" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="1" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off" default="yes"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="shanghss" sourcefile="zn.c" romof="coh3002t">
-		<description>Shanghai Shoryu Sairin (V2.03J 2000/05/26 12:45:28)</description>
-		<year>2000</year>
-		<manufacturer>Warashi</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30" sha1="78361f46fa7186d5058937c86c66247a86b1257f" region="user2" offset="0"/>
-		<disk name="shanghss" sha1="7964f71ec5c81d2120d83b63a82f97fbad5a8e6d" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off" default="yes"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="soutenry" sourcefile="zn.c" romof="coh3002t">
-		<description>Soutenryu (V2.07J 2000/12/14 11:13:02)</description>
-		<year>2000</year>
-		<manufacturer>Warashi</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30" sha1="78361f46fa7186d5058937c86c66247a86b1257f" region="user2" offset="0"/>
-		<disk name="soutenry" sha1="9204d0be833d29f37b8cd3fbdf09da69b622254b" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off" default="yes"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="usagi" sourcefile="zn.c" romof="coh3002t">
-		<description>Usagi (V2.02J 2001/10/02 12:41:19)</description>
-		<year>2001</year>
-		<manufacturer>Warashi / Mahjong Kobo / Taito</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30" sha1="78361f46fa7186d5058937c86c66247a86b1257f" region="user2" offset="0"/>
-		<disk name="usagi" sha1="edf9dd271957f6cb06feed238ae21100514bef8e" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="1" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off" default="yes"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="shangtou" sourcefile="zn.c" romof="coh3002t">
-		<description>Shanghai Sangokuhai Tougi (Ver 2.01J 2002/01/18 18:26:58)</description>
-		<year>2002</year>
-		<manufacturer>Warashi / Sunsoft / Taito</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30" sha1="78361f46fa7186d5058937c86c66247a86b1257f" region="user2" offset="0"/>
-		<disk name="shanghaito" sha1="9901db5a9aae77e3af4157aa2c601eaab5b7ca85" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off" default="yes"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="nightrai" sourcefile="zn.c" romof="coh3002t">
-		<description>Night Raid (V2.03J 2001/02/26 17:00)</description>
-		<year>2001</year>
-		<manufacturer>Takumi</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30" sha1="78361f46fa7186d5058937c86c66247a86b1257f" region="user2" offset="0"/>
-		<disk name="nightrai" sha1="74d0458f851cbcf10453c5cc4c47bb4388244cdf" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off" default="yes"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="otenki" sourcefile="zn.c" romof="coh3002t">
-		<description>Otenki Kororin (V2.01J 2001/07/02 10:00)</description>
-		<year>2001</year>
-		<manufacturer>Takumi</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30" sha1="78361f46fa7186d5058937c86c66247a86b1257f" region="user2" offset="0"/>
-		<disk name="otenki" sha1="7e745ca4c4570215f452fd09cdd56a42c39caeba" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off" default="yes"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="xiistag" sourcefile="zn.c" romof="coh3002t">
-		<description>XII Stag (V2.01J 2002/6/26 22:27)</description>
-		<year>2002</year>
-		<manufacturer>Triangle Service</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30" sha1="78361f46fa7186d5058937c86c66247a86b1257f" region="user2" offset="0"/>
-		<disk name="xiistag" sha1="586e37c8d926293b2bd928e5f0d693910cfb05a2" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="vertical" width="480" height="640" aspectx="3" aspecty="4" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off" default="yes"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="aerofgtsg" sourcefile="zn.c" romof="coh3002t">
-		<description>Aero Fighters Special (VER 1.00G)</description>
-		<year>2011</year>
-		<manufacturer>bootleg (Arcade MOD BIOS)</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_modbios_mb-2011.bin" merge="f35-01_m27c800_modbios_mb-2011.bin" size="1048576" crc="f98ae118" sha1="c6918dfbb6fcf686dde4b731e84f740177ab31f0" region="user2" offset="0"/>
-		<disk name="aerofsp" sha1="2e768dc83d10e38b4814734f0c748cf55bb2b3ca" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="vertical" width="480" height="640" aspectx="3" aspecty="4" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="2" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Save">
-			<dipvalue name="Yes" default="yes"/>
-			<dipvalue name="No"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto" default="yes"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="brvbladeg" sourcefile="zn.c" romof="coh3002t">
-		<description>Brave Blade (VER 1.40G)</description>
-		<year>2011</year>
-		<manufacturer>bootleg (Arcade MOD BIOS)</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_modbios_mb-2011.bin" merge="f35-01_m27c800_modbios_mb-2011.bin" size="1048576" crc="f98ae118" sha1="c6918dfbb6fcf686dde4b731e84f740177ab31f0" region="user2" offset="0"/>
-		<disk name="braveblade" sha1="63d6de481eb34b261b4f91d1127dbadae01210be" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="vertical" width="480" height="640" aspectx="3" aspecty="4" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto" default="yes"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="flamegung" sourcefile="zn.c" romof="coh3002t">
-		<description>Flame Gunner (VER 1.40G)</description>
-		<year>2011</year>
-		<manufacturer>bootleg (Arcade MOD BIOS)</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_modbios_mb-2011.bin" merge="f35-01_m27c800_modbios_mb-2011.bin" size="1048576" crc="f98ae118" sha1="c6918dfbb6fcf686dde4b731e84f740177ab31f0" region="user2" offset="0"/>
-		<disk name="flamegun" sha1="4f011a88985620d4d5b696340c48d9ea2454b647" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto" default="yes"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="ftimpactg" sourcefile="zn.c" romof="coh3002t">
-		<description>Fighters' Impact (VER 2.10G)</description>
-		<year>2011</year>
-		<manufacturer>bootleg (Arcade MOD BIOS)</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_modbios_mb-2011.bin" merge="f35-01_m27c800_modbios_mb-2011.bin" size="1048576" crc="f98ae118" sha1="c6918dfbb6fcf686dde4b731e84f740177ab31f0" region="user2" offset="0"/>
-		<disk name="ftimpact" sha1="aa6a0c1002c02b4a4ddb41eed64f9e47ac6adfa8" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto" default="yes"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="gdariusg" sourcefile="zn.c" romof="coh3002t">
-		<description>G-Darius (VER 2.70G)</description>
-		<year>2011</year>
-		<manufacturer>bootleg (Arcade MOD BIOS)</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_modbios_mb-2011.bin" merge="f35-01_m27c800_modbios_mb-2011.bin" size="1048576" crc="f98ae118" sha1="c6918dfbb6fcf686dde4b731e84f740177ab31f0" region="user2" offset="0"/>
-		<disk name="gdarius" sha1="2888fb3989c6628ad09307258ae78c175a8867c6" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto" default="yes"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="raystormg" sourcefile="zn.c" romof="coh3002t">
-		<description>RayStorm (VER 2.60G)</description>
-		<year>2011</year>
-		<manufacturer>bootleg (Arcade MOD BIOS)</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_modbios_mb-2011.bin" merge="f35-01_m27c800_modbios_mb-2011.bin" size="1048576" crc="f98ae118" sha1="c6918dfbb6fcf686dde4b731e84f740177ab31f0" region="user2" offset="0"/>
-		<disk name="raystorm" sha1="3ff1979c45670d813f292a88ada1a0e9586718e7" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="2" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto" default="yes"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="shngmtkbg" sourcefile="zn.c" romof="coh3002t">
-		<description>Shanghai Matekibuyuu (VER 1.20G)</description>
-		<year>2011</year>
-		<manufacturer>bootleg (Arcade MOD BIOS)</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_modbios_mb-2011.bin" merge="f35-01_m27c800_modbios_mb-2011.bin" size="1048576" crc="f98ae118" sha1="c6918dfbb6fcf686dde4b731e84f740177ab31f0" region="user2" offset="0"/>
-		<disk name="shangmtkb" sha1="ba4067698b92fa83202ea10b2f836c094cbfc357" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto" default="yes"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="tblkkuzug" sourcefile="zn.c" romof="coh3002t">
-		<description>The Block Kuzushi (VER 1.10G)</description>
-		<year>2011</year>
-		<manufacturer>bootleg (Arcade MOD BIOS)</manufacturer>
-		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7" sha1="0e17fec2286e4e25deb23d40e41ce0986f373d49" region="user3" offset="0"/>
-		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1" sha1="2cc02113207a8f0b078152d31ce6503411750e70" region="user4" offset="0"/>
-		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3" sha1="9dcba08f10775a9adf2b1f382c947460edd3d239" region="user5" offset="0"/>
-		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236" sha1="c6dad60266ce2ff635696bc0d91903c543273559" region="user1" offset="0"/>
-		<rom name="f35-01_m27c800_modbios_mb-2011.bin" merge="f35-01_m27c800_modbios_mb-2011.bin" size="1048576" crc="f98ae118" sha1="c6918dfbb6fcf686dde4b731e84f740177ab31f0" region="user2" offset="0"/>
-		<disk name="tblkkuzushi" sha1="2801a8b1c789a8b0ea73f083d4bd3db1ef6971d8" region="disks" index="0"/>
-		<chip type="cpu" name="PSX CPU" clock="25000000"/>
-		<chip type="cpu" soundonly="yes" name="MN10200" clock="6250000"/>
-		<chip type="audio" name="PSX SPU"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3" refresh="60.000000"/>
-		<sound channels="2"/>
-		<input players="2" control="joy8way" buttons="3" coins="2" service="yes" tilt="yes"/>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Service Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="Test Mode">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<dipswitch name="BIOS Flash (JP1, restart)">
-			<dipvalue name="Auto" default="yes"/>
-			<dipvalue name="On"/>
-			<dipvalue name="Off"/>
 		</dipswitch>
 		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
 	</game>
@@ -219272,6 +218000,86 @@
 		<rom name="epr-17241.ic32" size="524288" crc="1cad1149" sha1="77fb0482fa35e615c0bed65f4d7f4dd89b241f23" region="cpu1" offset="0"/>
 		<rom name="epr-17240.ic31" size="524288" crc="beecf96d" sha1="c2bdad4b6184c11f81f2a5db409cb4ea186205a7" region="cpu1" offset="1"/>
 		<rom name="epr-17239.ic4" size="524288" crc="020ff6ef" sha1="6095b8277b47a6fd7a9721f15a70ae5bf6be9b1a" region="sound1" offset="0"/>
+		<chip type="cpu" name="68000" clock="8948862"/>
+		<chip type="audio" name="YM2612" clock="7670453"/>
+		<chip type="audio" name="SN76496" clock="3579545"/>
+		<chip type="audio" name="uPD7759"/>
+		<video screen="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3" refresh="59.922745"/>
+		<sound channels="1"/>
+		<input players="2" control="joy8way" buttons="2" coins="2" service="yes"/>
+		<dipswitch name="Coin A">
+			<dipvalue name="4 Coins/1 Credit"/>
+			<dipvalue name="3 Coins/1 Credit"/>
+			<dipvalue name="2 Coins/1 Credit"/>
+			<dipvalue name="2 Coins/1 Credit 5/3 6/4"/>
+			<dipvalue name="2 Coins/1 Credit, 4/3"/>
+			<dipvalue name="1 Coin/1 Credit" default="yes"/>
+			<dipvalue name="1 Coin/1 Credit, 5/6"/>
+			<dipvalue name="1 Coin/1 Credit, 4/5"/>
+			<dipvalue name="1 Coin/1 Credit, 2/3"/>
+			<dipvalue name="2 Coins/3 Credits"/>
+			<dipvalue name="1 Coin/2 Credits"/>
+			<dipvalue name="1 Coin/3 Credits"/>
+			<dipvalue name="1 Coin/4 Credits"/>
+			<dipvalue name="1 Coin/5 Credits"/>
+			<dipvalue name="1 Coin/6 Credits"/>
+			<dipvalue name="1 Coin/1 Credit (Freeplay if Coin B also)"/>
+		</dipswitch>
+		<dipswitch name="Coin B">
+			<dipvalue name="4 Coins/1 Credit"/>
+			<dipvalue name="3 Coins/1 Credit"/>
+			<dipvalue name="2 Coins/1 Credit"/>
+			<dipvalue name="2 Coins/1 Credit 5/3 6/4"/>
+			<dipvalue name="2 Coins/1 Credit, 4/3"/>
+			<dipvalue name="1 Coin/1 Credit" default="yes"/>
+			<dipvalue name="1 Coin/1 Credit, 5/6"/>
+			<dipvalue name="1 Coin/1 Credit, 4/5"/>
+			<dipvalue name="1 Coin/1 Credit, 2/3"/>
+			<dipvalue name="2 Coins/3 Credits"/>
+			<dipvalue name="1 Coin/2 Credits"/>
+			<dipvalue name="1 Coin/3 Credits"/>
+			<dipvalue name="1 Coin/4 Credits"/>
+			<dipvalue name="1 Coin/5 Credits"/>
+			<dipvalue name="1 Coin/6 Credits"/>
+			<dipvalue name="1 Coin/1 Credit (Freeplay if Coin A also)"/>
+		</dipswitch>
+		<dipswitch name="Rannyu Off Button">
+			<dipvalue name="Use" default="yes"/>
+			<dipvalue name="No Use"/>
+		</dipswitch>
+		<dipswitch name="Demo Sounds">
+			<dipvalue name="Off"/>
+			<dipvalue name="On" default="yes"/>
+		</dipswitch>
+		<dipswitch name="Turn Direction">
+			<dipvalue name="1:Right  2:Left" default="yes"/>
+			<dipvalue name="1:Left  2:Right"/>
+		</dipswitch>
+		<dipswitch name="Difficulty">
+			<dipvalue name="Easy"/>
+			<dipvalue name="Medium" default="yes"/>
+			<dipvalue name="Hard"/>
+			<dipvalue name="Hardest"/>
+		</dipswitch>
+		<dipswitch name="VS Mode Match/1 Play">
+			<dipvalue name="1" default="yes"/>
+			<dipvalue name="2"/>
+			<dipvalue name="3"/>
+			<dipvalue name="4"/>
+		</dipswitch>
+		<dipswitch name="Battle Start credit">
+			<dipvalue name="1"/>
+			<dipvalue name="2" default="yes"/>
+		</dipswitch>
+		<driver status="good" color="good" sound="good" graphic="good" palettesize="2048"/>
+	</game>
+	<game name="puyopuy2e" sourcefile="segac2.c" cloneof="puyopuy2" romof="puyopuy2">
+		<description>Puyo Puyo 2 (English Bootleg)</description>
+		<year>1994</year>
+		<manufacturer>bootleg</manufacturer>
+		<rom name="pp2e-17241.ic32" size="524288" crc="30aa4d00" sha1="c5bd269591ce93e900131e439a744fd0f14bb263" region="cpu1" offset="0"/>
+		<rom name="pp2e-17240.ic31" size="524288" crc="9df07ff6" sha1="322029b9f355135bf7d0080b2d9f89a7f259e6c8" region="cpu1" offset="1"/>
+		<rom name="epr-17239.ic4" merge="epr-17239.ic4" size="524288" crc="020ff6ef" sha1="6095b8277b47a6fd7a9721f15a70ae5bf6be9b1a" region="sound1" offset="0"/>
 		<chip type="cpu" name="68000" clock="8948862"/>
 		<chip type="audio" name="YM2612" clock="7670453"/>
 		<chip type="audio" name="SN76496" clock="3579545"/>
@@ -270773,7 +269581,7 @@
 		<rom name="753jaa08.23d" size="524288" crc="6559f0c8" sha1="0d6ec4bdc22c02cb9fb8de36b0a8f7a6c983440e" region="gfx2" offset="1"/>
 		<rom name="753jaa09.25d" size="524288" crc="b50c3dbb" sha1="6022ea249aad0793b2279699e68087b4bc9b4ef1" region="gfx2" offset="100000"/>
 		<rom name="753jaa10.27d" size="524288" crc="391f4bfd" sha1="791c9889ea3ce639bbfb87934a1cad9aa3c9ccde" region="gfx2" offset="100001"/>
-		<disk name="753jaa11.chd" sha1="71d200d1bd3f1f3a01f4daa78dc9abcca8b8a1fb" md5="d56ec7b9877d1f26d7fc1cabed404947" region="disks" index="0"/>
+		<disk name="753jaa11" sha1="71d200d1bd3f1f3a01f4daa78dc9abcca8b8a1fb" md5="d56ec7b9877d1f26d7fc1cabed404947" region="disks" index="0"/>
 		<chip type="cpu" name="68EC020" clock="8000000"/>
 		<chip type="audio" name="054539" clock="48000"/>
 		<chip type="audio" name="054539" clock="48000"/>
@@ -270872,7 +269680,7 @@
 		<rom name="853jaa08.23d" size="524288" crc="926fc37c" sha1="f251cba56ca201f0e748112462116cff218b66da" region="gfx2" offset="1"/>
 		<rom name="853jaa09.25d" size="524288" crc="8584e21e" sha1="3d1ca6de00f9ac07bbe7cd1e67093cca7bf484bb" region="gfx2" offset="100000"/>
 		<rom name="853jaa10.27d" size="524288" crc="9cb92d98" sha1="6ace4492ba0b5a8f94a9e7b4f7126b31c6254637" region="gfx2" offset="100001"/>
-		<disk name="853jaa11.chd" sha1="03d6cc5aea5920163fbaba34c4f838ca605a87e3" md5="37281741b748bea7dfa711a956649d1e" region="disks" index="0"/>
+		<disk name="853jaa11" sha1="03d6cc5aea5920163fbaba34c4f838ca605a87e3" md5="37281741b748bea7dfa711a956649d1e" region="disks" index="0"/>
 		<chip type="cpu" name="68EC020" clock="8000000"/>
 		<chip type="audio" name="054539" clock="48000"/>
 		<chip type="audio" name="054539" clock="48000"/>
@@ -270971,7 +269779,7 @@
 		<rom name="853jaa08.23d" merge="853jaa08.23d" size="524288" crc="926fc37c" sha1="f251cba56ca201f0e748112462116cff218b66da" region="gfx2" offset="1"/>
 		<rom name="853jaa09.25d" merge="853jaa09.25d" size="524288" crc="8584e21e" sha1="3d1ca6de00f9ac07bbe7cd1e67093cca7bf484bb" region="gfx2" offset="100000"/>
 		<rom name="853jaa10.27d" merge="853jaa10.27d" size="524288" crc="9cb92d98" sha1="6ace4492ba0b5a8f94a9e7b4f7126b31c6254637" region="gfx2" offset="100001"/>
-		<disk name="853jaa11.chd" sha1="03d6cc5aea5920163fbaba34c4f838ca605a87e3" md5="37281741b748bea7dfa711a956649d1e" region="disks" index="0"/>
+		<disk name="853jaa11" sha1="03d6cc5aea5920163fbaba34c4f838ca605a87e3" md5="37281741b748bea7dfa711a956649d1e" region="disks" index="0"/>
 		<chip type="cpu" name="68EC020" clock="8000000"/>
 		<chip type="audio" name="054539" clock="48000"/>
 		<chip type="audio" name="054539" clock="48000"/>
@@ -271070,7 +269878,7 @@
 		<rom name="858jaa08.23d" size="524288" crc="c731dc8f" sha1="1a937d76c02711b7f73743c9999456d4408ad284" region="gfx2" offset="1"/>
 		<rom name="858jaa09.25d" size="524288" crc="0b4ad843" sha1="c01e15053dd1975dc68db9f4e6da47062d8f9b54" region="gfx2" offset="100000"/>
 		<rom name="858jaa10.27d" size="524288" crc="00b124ee" sha1="435d28a327c2707833a8ddfe841104df65ffa3f8" region="gfx2" offset="100001"/>
-		<disk name="858jaa11.chd" sha1="86f8bb393d3db3c3f492f007a5b4eaec58dfca09" md5="e7b26f6f03f807a32b2e5e291324d582" region="disks" index="0"/>
+		<disk name="858jaa11" sha1="86f8bb393d3db3c3f492f007a5b4eaec58dfca09" md5="e7b26f6f03f807a32b2e5e291324d582" region="disks" index="0"/>
 		<chip type="cpu" name="68EC020" clock="8000000"/>
 		<chip type="audio" name="054539" clock="48000"/>
 		<chip type="audio" name="054539" clock="48000"/>
@@ -271169,7 +269977,7 @@
 		<rom name="858uaa08.23d" size="524288" crc="f21c3f45" sha1="1d7ff2c4161605b382d07900142093192aa93a48" region="gfx2" offset="1"/>
 		<rom name="858uaa09.25d" size="524288" crc="99519886" sha1="664f6bd953201a6e2fc123cb8b3facf72766107d" region="gfx2" offset="100000"/>
 		<rom name="858uaa10.27d" size="524288" crc="20aa7145" sha1="eeff87eb9a9864985d751f45e843ee6e73db8cfd" region="gfx2" offset="100001"/>
-		<disk name="858jaa11.chd" sha1="86f8bb393d3db3c3f492f007a5b4eaec58dfca09" md5="e7b26f6f03f807a32b2e5e291324d582" region="disks" index="0"/>
+		<disk name="858jaa11" sha1="86f8bb393d3db3c3f492f007a5b4eaec58dfca09" md5="e7b26f6f03f807a32b2e5e291324d582" region="disks" index="0"/>
 		<chip type="cpu" name="68EC020" clock="8000000"/>
 		<chip type="audio" name="054539" clock="48000"/>
 		<chip type="audio" name="054539" clock="48000"/>
@@ -271268,7 +270076,7 @@
 		<rom name="847jab08.23d" size="524288" crc="8ff084d6" sha1="50cff8c701e33f2630925c1a9ae4351076912acd" region="gfx2" offset="1"/>
 		<rom name="847jab09.25d" size="524288" crc="2e4ac9fe" sha1="bbd4c6e0c82fc0be88f851e901e5853b6bcf775f" region="gfx2" offset="100000"/>
 		<rom name="847jab10.27d" size="524288" crc="c78516f5" sha1="1adf5805c808dc55de14a9a9b20c3d2cf7bf414d" region="gfx2" offset="100001"/>
-		<disk name="847jaa11.chd" sha1="374d5d5340d4a8818577f9ae81021651d6ee3429" md5="47cb5c1b856aa11cf38f0c7ea4a7d1c3" region="disks" index="0"/>
+		<disk name="847jaa11" sha1="374d5d5340d4a8818577f9ae81021651d6ee3429" md5="47cb5c1b856aa11cf38f0c7ea4a7d1c3" region="disks" index="0"/>
 		<chip type="cpu" name="68EC020" clock="8000000"/>
 		<chip type="audio" name="054539" clock="48000"/>
 		<chip type="audio" name="054539" clock="48000"/>
@@ -271365,7 +270173,7 @@
 		<rom name="988uaa08.23d" size="524288" crc="77777e59" sha1="33b5508b961a04b82c9967a3326af6bbd838b85e" region="gfx2" offset="1"/>
 		<rom name="988uaa09.25d" size="524288" crc="c2ad6810" sha1="706388c5acf6718297fd90e10f8a673463a0893b" region="gfx2" offset="100000"/>
 		<rom name="988uaa10.27d" size="524288" crc="dab0f3c9" sha1="6fd899e753e32f60262c54ab8553c686c7ef28de" region="gfx2" offset="100001"/>
-		<disk name="988jaa11.chd" sha1="9ccc04973b035d20dada83842c8ee5387472870e" md5="cc21d58d6bee58f1c4baf08f345fe2c5" region="disks" index="0"/>
+		<disk name="988jaa11" sha1="9ccc04973b035d20dada83842c8ee5387472870e" md5="cc21d58d6bee58f1c4baf08f345fe2c5" region="disks" index="0"/>
 		<chip type="cpu" name="68EC020" clock="8000000"/>
 		<chip type="audio" name="054539" clock="48000"/>
 		<chip type="audio" name="054539" clock="48000"/>
@@ -271462,7 +270270,7 @@
 		<rom name="995jaa08.23d" size="524288" crc="375d3d17" sha1="180cb5ad4497b3745aa9317764f237b30a678b31" region="gfx2" offset="1"/>
 		<rom name="995jaa09.25d" size="524288" crc="1510a9c2" sha1="daf1ab26b7b6b0fe0123b3fbee68684157c2ce51" region="gfx2" offset="100000"/>
 		<rom name="995jaa10.27d" size="524288" crc="f9e4e9f2" sha1="fe91badf6b0baeea690d75399d8c66fabcf6d352" region="gfx2" offset="100001"/>
-		<disk name="995jaa11.chd" sha1="deed0fca533f3e56e04f9967f3f76145ca106f06" md5="8f5936d2b0b0914b5c88f5432c6cac21" region="disks" index="0"/>
+		<disk name="995jaa11" sha1="deed0fca533f3e56e04f9967f3f76145ca106f06" md5="8f5936d2b0b0914b5c88f5432c6cac21" region="disks" index="0"/>
 		<chip type="cpu" name="68EC020" clock="8000000"/>
 		<chip type="audio" name="054539" clock="48000"/>
 		<chip type="audio" name="054539" clock="48000"/>
@@ -271557,7 +270365,7 @@
 		<rom name="a05jaa08.23d" size="524288" crc="f067494f" sha1="ef031b5501556c1aa047a51604a44551b35a8b99" region="gfx2" offset="1"/>
 		<rom name="a05jaa09.25d" size="524288" crc="1504d62c" sha1="3c31c6625bc089235a96fe21021239f2d0c0f6e1" region="gfx2" offset="100000"/>
 		<rom name="a05jaa10.27d" size="524288" crc="99d75c36" sha1="9599420863aa0a9492d3caeb03f8ac5fd4c3cdb2" region="gfx2" offset="100001"/>
-		<disk name="a05jaa11.chd" sha1="1a45e99667c158517d8edcd66453cd56631b5f6a" md5="180f7b1b2145fab2d2ba717780f2ca26" region="disks" index="0"/>
+		<disk name="a05jaa11" sha1="1a45e99667c158517d8edcd66453cd56631b5f6a" md5="180f7b1b2145fab2d2ba717780f2ca26" region="disks" index="0"/>
 		<chip type="cpu" name="68EC020" clock="8000000"/>
 		<chip type="audio" name="054539" clock="48000"/>
 		<chip type="audio" name="054539" clock="48000"/>
@@ -291576,7 +290384,7 @@
 		<rom name="3p" size="524288" crc="eb10f539" sha1="dadc4be5a442dd4bd17385033056555e528ed994" region="user1" dispose="yes" offset="1"/>
 		<rom name="3m" size="524288" crc="c6d8322b" sha1="90cf848a4195c51b505653cc2c74a3b9e3c851b8" region="user1" dispose="yes" offset="2"/>
 		<rom name="3k" size="524288" crc="729eb1b7" sha1="21864b4281b1ad17b2903e3aa294e4be74161e80" region="user1" dispose="yes" offset="3"/>
-		<disk name="area51.chd" sha1="9ea749404c9a5d44f407cdb8803293ec0d61410d" md5="130b330eff59403f8fc3433ff501852b" region="disks" index="0"/>
+		<disk name="area51" sha1="9ea749404c9a5d44f407cdb8803293ec0d61410d" md5="130b330eff59403f8fc3433ff501852b" region="disks" index="0"/>
 		<chip type="cpu" name="68EC020" clock="25000000"/>
 		<chip type="cpu" name="Jaguar GPU" clock="26000000"/>
 		<chip type="cpu" soundonly="yes" name="Jaguar DSP" clock="26000000"/>
@@ -291597,7 +290405,7 @@
 		<rom name="area51mx.3p" size="524288" crc="a3c93684" sha1="f6b3357bb69900a176fd6bc6b819b2f57b7d0f59" region="user1" dispose="yes" offset="1"/>
 		<rom name="area51mx.3m" size="524288" crc="d800ac17" sha1="3d515c8608d8101ee9227116175b3c3f1fe22e0c" region="user1" dispose="yes" offset="2"/>
 		<rom name="area51mx.3k" size="524288" crc="0e78f308" sha1="adc4c8e441eb8fe525d0a6220eb3a2a8791a7289" region="user1" dispose="yes" offset="3"/>
-		<disk name="area51mx.chd" sha1="7e629045eb5baa8cd522273befffbf8520828938" md5="fce1a0954759fa22e50747959716823d" region="disks" index="0"/>
+		<disk name="area51mx" sha1="7e629045eb5baa8cd522273befffbf8520828938" md5="fce1a0954759fa22e50747959716823d" region="disks" index="0"/>
 		<chip type="cpu" name="68EC020" clock="25000000"/>
 		<chip type="cpu" name="Jaguar GPU" clock="26000000"/>
 		<chip type="cpu" soundonly="yes" name="Jaguar DSP" clock="26000000"/>
@@ -291618,7 +290426,7 @@
 		<rom name="a51mxr3k.hl" size="524288" crc="0af49d74" sha1="c19f26056a823fd32293e9a7b3ea868640eabf49" region="user1" dispose="yes" offset="1"/>
 		<rom name="a51mxr3k.lh" size="524288" crc="d7d94dac" sha1="2060a74715f36a0d7f5dd0855eda48ad1f20f095" region="user1" dispose="yes" offset="2"/>
 		<rom name="a51mxr3k.ll" size="524288" crc="ece9e5ae" sha1="7e44402726f5afa6d1670b27aa43ad13d21c4ad9" region="user1" dispose="yes" offset="3"/>
-		<disk name="area51mx.chd" sha1="7e629045eb5baa8cd522273befffbf8520828938" md5="fce1a0954759fa22e50747959716823d" region="disks" index="0"/>
+		<disk name="area51mx" sha1="7e629045eb5baa8cd522273befffbf8520828938" md5="fce1a0954759fa22e50747959716823d" region="disks" index="0"/>
 		<chip type="cpu" name="R3000" clock="33000000"/>
 		<chip type="cpu" name="Jaguar GPU" clock="26000000"/>
 		<chip type="cpu" soundonly="yes" name="Jaguar DSP" clock="26000000"/>
@@ -291639,7 +290447,7 @@
 		<rom name="maxf_105.hl" size="524288" crc="3172611c" sha1="00f14f871b737c66c20f95743740d964d0be3f24" region="user1" dispose="yes" offset="1"/>
 		<rom name="maxf_105.lh" size="524288" crc="84d49423" sha1="88d9a6724f1118f2bbef5dfa27accc2b65c5ba1d" region="user1" dispose="yes" offset="2"/>
 		<rom name="maxf_105.ll" size="524288" crc="16d0768d" sha1="665a6d7602a7f2f5b1f332b0220b1533143d56b1" region="user1" dispose="yes" offset="3"/>
-		<disk name="maxforce.chd" sha1="59d77280afdb2d1f801ee81786aa7d3166ec2695" md5="b0a214c7b3f8ba9d592396332fc974c9" region="disks" index="0"/>
+		<disk name="maxforce" sha1="59d77280afdb2d1f801ee81786aa7d3166ec2695" md5="b0a214c7b3f8ba9d592396332fc974c9" region="disks" index="0"/>
 		<chip type="cpu" name="R3000" clock="33000000"/>
 		<chip type="cpu" name="Jaguar GPU" clock="26000000"/>
 		<chip type="cpu" soundonly="yes" name="Jaguar DSP" clock="26000000"/>
@@ -291660,7 +290468,7 @@
 		<rom name="maxf_102.hl" size="524288" crc="96c2cc1d" sha1="b332b8c042b92c736131c478cefac1c3c2d2673b" region="user1" dispose="yes" offset="1"/>
 		<rom name="maxf_102.lh" size="524288" crc="459ffba5" sha1="adb40db6904e84c17f32ac6518fd2e994da7883f" region="user1" dispose="yes" offset="2"/>
 		<rom name="maxf_102.ll" size="524288" crc="e491be7f" sha1="cbe281c099a4aa87067752d68cf2bb0ab3900531" region="user1" dispose="yes" offset="3"/>
-		<disk name="maxforce.chd" sha1="59d77280afdb2d1f801ee81786aa7d3166ec2695" md5="b0a214c7b3f8ba9d592396332fc974c9" region="disks" index="0"/>
+		<disk name="maxforce" sha1="59d77280afdb2d1f801ee81786aa7d3166ec2695" md5="b0a214c7b3f8ba9d592396332fc974c9" region="disks" index="0"/>
 		<chip type="cpu" name="R3000" clock="33000000"/>
 		<chip type="cpu" name="Jaguar GPU" clock="26000000"/>
 		<chip type="cpu" soundonly="yes" name="Jaguar DSP" clock="26000000"/>
@@ -291681,7 +290489,7 @@
 		<rom name="hl" size="524288" crc="146060a1" sha1="f291989f1f0ef228757f1990fb14da5ff8f3cf8d" region="user1" dispose="yes" offset="1"/>
 		<rom name="lh" size="524288" crc="be4b2ef6" sha1="4332b3036e9cb12685e914d085d9a63aa856f0be" region="user1" dispose="yes" offset="2"/>
 		<rom name="ll" size="524288" crc="ba8753eb" sha1="0322e0e37d814a38d08ba191b1a97fb1a55fe461" region="user1" dispose="yes" offset="3"/>
-		<disk name="vcircle.chd" sha1="f1d3e3d081d10ec42d07cd695d52b44812264983" md5="fc316bd92363573d60083514223c6816" region="disks" index="0"/>
+		<disk name="vcircle" sha1="f1d3e3d081d10ec42d07cd695d52b44812264983" md5="fc316bd92363573d60083514223c6816" region="disks" index="0"/>
 		<chip type="cpu" name="R3000" clock="33000000"/>
 		<chip type="cpu" name="Jaguar GPU" clock="26000000"/>
 		<chip type="cpu" soundonly="yes" name="Jaguar DSP" clock="26000000"/>
@@ -317842,7 +316650,7 @@
 		<manufacturer>Midway</manufacturer>
 		<rom name="u2.rom" size="32768" crc="bec7d3ae" sha1="db80aa4a645804a4574b07b9f34dec6b6b64190d" region="cpu2" offset="20000"/>
 		<rom name="u41.rom" size="131072" crc="398c54cc" sha1="6c4b5d6ec5c844dcbf181f9d86a9196a088ed2db" region="user1" offset="0"/>
-		<disk name="wargods.chd" sha1="4b02f8f33027a0e7b2c750c10da1fe22222b3e1e" md5="9a41ae319a67fc626377b6d9ea34c860" region="disks" index="0"/>
+		<disk name="wargods" sha1="4b02f8f33027a0e7b2c750c10da1fe22222b3e1e" md5="9a41ae319a67fc626377b6d9ea34c860" region="disks" index="0"/>
 		<chip type="cpu" name="TMS32031" clock="50000000"/>
 		<chip type="cpu" soundonly="yes" name="ADSP2115" clock="16000000"/>
 		<chip type="audio" name="Custom"/>
@@ -317924,7 +316732,7 @@
 		<manufacturer>Atari Games</manufacturer>
 		<rom name="l1.1_gretzky_video_system_boot_u95.u95" size="32768" crc="c589458c" sha1="0cf970a35910a74cdcf3bd8119bfc0c693e19b00" region="cpu2" offset="20000"/>
 		<rom name="l1.2_gretzky_video_system_boot_u32.u32" size="524288" crc="15e4cea2" sha1="72c0db7dc53ce645ba27a5311b5ce803ad39f131" region="user1" offset="0"/>
-		<disk name="wg3dh.chd" sha1="4fc6f25d7f043d9bcf8743aa8df1d9be3cbc375b" region="disks" index="0"/>
+		<disk name="wg3dh" sha1="4fc6f25d7f043d9bcf8743aa8df1d9be3cbc375b" region="disks" index="0"/>
 		<chip type="cpu" name="R4600" clock="100000000"/>
 		<chip type="cpu" soundonly="yes" name="ADSP2115" clock="16000000"/>
 		<chip type="audio" name="Custom"/>
@@ -318001,7 +316809,7 @@
 		<manufacturer>Atari Games</manufacturer>
 		<rom name="l0.1_gretzky_video_system_boot_u95.u95" merge="l1.1_gretzky_video_system_boot_u95.u95" size="32768" crc="c589458c" sha1="0cf970a35910a74cdcf3bd8119bfc0c693e19b00" region="cpu2" offset="20000"/>
 		<rom name="l0.1_gretzky_video_system_boot_u32.u32" size="524288" crc="80fb6dfd" sha1="b78d1c8abdb875196c5cd9afc986f54865a90aba" region="user1" offset="0"/>
-		<disk name="wg3dhfe.chd" sha1="49b72e7e76036b119bfc8b9a0ef8b9acd346d0be" region="disks" index="0"/>
+		<disk name="wg3dhfe" sha1="49b72e7e76036b119bfc8b9a0ef8b9acd346d0be" region="disks" index="0"/>
 		<chip type="cpu" name="R4600" clock="100000000"/>
 		<chip type="cpu" soundonly="yes" name="ADSP2115" clock="16000000"/>
 		<chip type="audio" name="Custom"/>
@@ -318078,7 +316886,7 @@
 		<manufacturer>Atari Games</manufacturer>
 		<rom name="soundl11.u95" size="32768" crc="c589458c" sha1="0cf970a35910a74cdcf3bd8119bfc0c693e19b00" region="cpu2" offset="20000"/>
 		<rom name="mace10ce.u32" size="524288" crc="7a50b37e" sha1="33788835f84a9443566c80bee9f20a1691490c6d" region="user1" offset="0"/>
-		<disk name="mace.chd" sha1="96ec8d3ff5dd894e21aa81403bcdbeba44bb97ea" region="disks" index="0"/>
+		<disk name="mace" sha1="96ec8d3ff5dd894e21aa81403bcdbeba44bb97ea" region="disks" index="0"/>
 		<rom name="314_mace.u96" size="8192" crc="65943e82" sha1="984a1938f43671fc8f6394677396451dab7f042b" region="user4" offset="0"/>
 		<chip type="cpu" name="R5000" clock="150000000"/>
 		<chip type="cpu" soundonly="yes" name="ADSP2115" clock="16000000"/>
@@ -318156,7 +316964,7 @@
 		<manufacturer>Atari Games</manufacturer>
 		<rom name="soundl11.u95" merge="soundl11.u95" size="32768" crc="c589458c" sha1="0cf970a35910a74cdcf3bd8119bfc0c693e19b00" region="cpu2" offset="20000"/>
 		<rom name="maceboot.u32" size="524288" crc="effe3ebc" sha1="7af3ca3580d6276ffa7ab8b4c57274e15ee6bcbb" region="user1" offset="0"/>
-		<disk name="macea.chd" sha1="9bd4a60627915d71932cab24f89c48ea21f4c1cb" region="disks" index="0"/>
+		<disk name="macea" sha1="9bd4a60627915d71932cab24f89c48ea21f4c1cb" region="disks" index="0"/>
 		<rom name="314_mace.u96" merge="314_mace.u96" size="8192" crc="65943e82" sha1="984a1938f43671fc8f6394677396451dab7f042b" region="user4" offset="0"/>
 		<chip type="cpu" name="R5000" clock="150000000"/>
 		<chip type="cpu" soundonly="yes" name="ADSP2115" clock="16000000"/>
@@ -318238,7 +317046,7 @@
 		<rom name="sfrush.u61" size="2097152" crc="f3a00ee8" sha1="c1ac780efc32b2e30522d7cc3e6d92e7daaadddd" region="user3" offset="400002"/>
 		<rom name="sfrush.u53" size="2097152" crc="71f8ddb0" sha1="c24bef801f43bae68fda043c4356e8cf1298ca97" region="user3" offset="800000"/>
 		<rom name="sfrush.u49" size="2097152" crc="dfb0a54c" sha1="ed34f9485f7a7e5bb73bf5c6428b27548e12db12" region="user3" offset="800002"/>
-		<disk name="sfrush.chd" sha1="e2db0270a707fb2115207f988d5751081d6b4994" region="disks" index="0"/>
+		<disk name="sfrush" sha1="e2db0270a707fb2115207f988d5751081d6b4994" region="disks" index="0"/>
 		<rom name="315_sf_rush.u96" size="8192" crc="e3527a3a" sha1="5e556e6dfd87df5a895bdf4bd7f77708ac327db7" region="user4" offset="0"/>
 		<chip type="cpu" name="R5000" clock="200000000"/>
 		<chip type="cpu" soundonly="yes" name="TMS32031" clock="33868800"/>
@@ -318318,7 +317126,7 @@
 		<rom name="audio.u61" size="2097152" crc="ea895d29" sha1="1edde0497f2abd1636c5d7bcfbc03bcff321261c" region="user3" offset="400002"/>
 		<rom name="audio.u53" size="2097152" crc="51c89a14" sha1="6bc62bcda224040a4596d795132874828011a038" region="user3" offset="800000"/>
 		<rom name="audio.u49" size="2097152" crc="e6b684d3" sha1="1f5bab7fae974cecc8756dd23e3c7aa2cf6e7dc7" region="user3" offset="800002"/>
-		<disk name="sfrushrk.chd" sha1="e763f26aca67ebc17fe8b8df4fba91d492cf7837" region="disks" index="0"/>
+		<disk name="sfrushrk" sha1="e763f26aca67ebc17fe8b8df4fba91d492cf7837" region="disks" index="0"/>
 		<rom name="331_rush_the_rock.u96" size="4096" crc="425155b6" sha1="4ec5471d8ede6154322e9dc6de372b8f4686e11b" region="user4" offset="0"/>
 		<chip type="cpu" name="R5000" clock="200000000"/>
 		<chip type="cpu" soundonly="yes" name="TMS32031" clock="33868800"/>
@@ -318394,7 +317202,7 @@
 		<manufacturer>Atari Games</manufacturer>
 		<rom name="sound102.u95" size="32768" crc="bec7d3ae" sha1="db80aa4a645804a4574b07b9f34dec6b6b64190d" region="cpu2" offset="20000"/>
 		<rom name="caspd1_2.u32" size="524288" crc="0a235e4e" sha1="b352f10fad786260b58bd344b5002b6ea7aaf76d" region="user1" offset="0"/>
-		<disk name="calspeed.chd" sha1="08d411c591d4b8bbdd6437ea80d01c4cec8516f8" region="disks" index="0"/>
+		<disk name="calspeed" sha1="08d411c591d4b8bbdd6437ea80d01c4cec8516f8" region="disks" index="0"/>
 		<rom name="329_calif_speed_31.u96" size="8192" crc="8b470160" sha1="4e4cc431432f07423cff2d711ae03de0a4e22f97" region="user4" offset="0"/>
 		<chip type="cpu" name="R5000" clock="150000000"/>
 		<chip type="cpu" soundonly="yes" name="ADSP2115" clock="16000000"/>
@@ -318470,7 +317278,7 @@
 		<manufacturer>Midway Games</manufacturer>
 		<rom name="sound102.u95" size="32768" crc="bec7d3ae" sha1="db80aa4a645804a4574b07b9f34dec6b6b64190d" region="cpu2" offset="20000"/>
 		<rom name="carnevil1_9.u32" size="524288" crc="82c07f2e" sha1="fa51c58022ce251c53bad12fc6ffadb35adb8162" region="user1" offset="0"/>
-		<disk name="carnevil.chd" sha1="5e6524d4b97de141c38e301a17e8af15661cb5d6" md5="6eafae86091c0a915cf8cfdc3d73adc2" region="disks" index="0"/>
+		<disk name="carnevil" sha1="5e6524d4b97de141c38e301a17e8af15661cb5d6" md5="6eafae86091c0a915cf8cfdc3d73adc2" region="disks" index="0"/>
 		<rom name="486_carnevil.u96" size="8192" crc="40eea9d4" sha1="60a5f5c4de716722fa2ff55dccfc5fbbd7cd02e1" region="user4" offset="0"/>
 		<chip type="cpu" name="R5000" clock="150000000"/>
 		<chip type="cpu" soundonly="yes" name="ADSP2115" clock="16000000"/>
@@ -318555,7 +317363,7 @@
 		<manufacturer>Midway Games</manufacturer>
 		<rom name="sound102.u95" size="32768" crc="bec7d3ae" sha1="db80aa4a645804a4574b07b9f34dec6b6b64190d" region="cpu2" offset="20000"/>
 		<rom name="biofreak.u32" size="524288" crc="cefa00bb" sha1="7e171610ede1e8a448fb8d175f9cb9e7d549de28" region="user1" offset="0"/>
-		<disk name="biofreak.chd" sha1="711241642f92ded8eaf20c418ea748989183fe10" region="disks" index="0"/>
+		<disk name="biofreak" sha1="711241642f92ded8eaf20c418ea748989183fe10" region="disks" index="0"/>
 		<chip type="cpu" name="R5000" clock="150000000"/>
 		<chip type="cpu" soundonly="yes" name="ADSP2115" clock="16000000"/>
 		<chip type="audio" name="Custom"/>
@@ -318634,7 +317442,7 @@
 		<manufacturer>Midway Games</manufacturer>
 		<rom name="sound102.u95" size="32768" crc="bec7d3ae" sha1="db80aa4a645804a4574b07b9f34dec6b6b64190d" region="cpu2" offset="20000"/>
 		<rom name="blitz1_2.u32" size="524288" crc="38dbecf5" sha1="7dd5a5b3baf83a7f8f877ff4cd3f5e8b5201b36f" region="user1" offset="0"/>
-		<disk name="blitz.chd" sha1="9131c7888e89b3c172780156ed3fe1fe46f78b0a" region="disks" index="0"/>
+		<disk name="blitz" sha1="9131c7888e89b3c172780156ed3fe1fe46f78b0a" region="disks" index="0"/>
 		<rom name="444_blitz.u96" size="8192" crc="240c4f08" sha1="a12b53995679e4ac8bbc8248ed446bf99bbb4ea1" region="user4" offset="0"/>
 		<chip type="cpu" name="R5000" clock="150000000"/>
 		<chip type="cpu" soundonly="yes" name="ADSP2115" clock="16000000"/>
@@ -318702,94 +317510,8 @@
 		<manufacturer>Midway Games</manufacturer>
 		<rom name="sound102.u95" size="32768" crc="bec7d3ae" sha1="db80aa4a645804a4574b07b9f34dec6b6b64190d" region="cpu2" offset="20000"/>
 		<rom name="bltz9910.u32" size="524288" crc="777119b2" sha1="40d255181c2f3a787919c339e83593fd506779a5" region="user1" offset="0"/>
-		<disk name="blitz99.chd" sha1="19877e26ffce81dd525031e9e2b4f83ff982e2d9" region="disks" index="0"/>
+		<disk name="blitz99" sha1="19877e26ffce81dd525031e9e2b4f83ff982e2d9" region="disks" index="0"/>
 		<rom name="481_blitz-99.u96" size="8192" crc="f58df548" sha1="5bda123035f49f06b4721ab4a1577a115470aa02" region="user4" offset="0"/>
-		<chip type="cpu" name="R5000" clock="150000000"/>
-		<chip type="cpu" soundonly="yes" name="ADSP2115" clock="16000000"/>
-		<chip type="audio" name="Custom"/>
-		<video screen="raster" orientation="horizontal" width="512" height="400" aspectx="4" aspecty="3" refresh="56.947609"/>
-		<sound channels="2"/>
-		<input players="4" control="stick" buttons="3" coins="4" service="yes" tilt="yes"/>
-		<dipswitch name="Coinage Source">
-			<dipvalue name="Dipswitch"/>
-			<dipvalue name="CMOS" default="yes"/>
-		</dipswitch>
-		<dipswitch name="Coinage">
-			<dipvalue name="USA 1" default="yes"/>
-			<dipvalue name="USA 2"/>
-			<dipvalue name="USA 3"/>
-			<dipvalue name="USA 4"/>
-			<dipvalue name="USA 5"/>
-			<dipvalue name="USA 6"/>
-			<dipvalue name="USA 7"/>
-			<dipvalue name="USA ECA"/>
-			<dipvalue name="France 1"/>
-			<dipvalue name="France 2"/>
-			<dipvalue name="France 3"/>
-			<dipvalue name="France 4"/>
-			<dipvalue name="France 5"/>
-			<dipvalue name="France 6"/>
-			<dipvalue name="France 7"/>
-			<dipvalue name="France ECA"/>
-			<dipvalue name="German 1"/>
-			<dipvalue name="German 2"/>
-			<dipvalue name="German 3"/>
-			<dipvalue name="German 4"/>
-			<dipvalue name="German 5"/>
-			<dipvalue name="German ECA"/>
-			<dipvalue name="U.K. 1 ECA"/>
-			<dipvalue name="U.K. 2 ECA"/>
-			<dipvalue name="U.K. 3 ECA"/>
-			<dipvalue name="U.K. 4"/>
-			<dipvalue name="U.K. 5"/>
-			<dipvalue name="U.K. 6 ECA"/>
-			<dipvalue name="U.K. 7 ECA"/>
-			<dipvalue name="Free Play"/>
-		</dipswitch>
-		<dipswitch name="Unknown">
-			<dipvalue name="0"/>
-			<dipvalue name="1" default="yes"/>
-		</dipswitch>
-		<dipswitch name="Power Up Test Loop">
-			<dipvalue name="No" default="yes"/>
-			<dipvalue name="Yes"/>
-		</dipswitch>
-		<dipswitch name="Joysticks">
-			<dipvalue name="8-Way" default="yes"/>
-			<dipvalue name="49-Way"/>
-		</dipswitch>
-		<dipswitch name="Graphics Mode">
-			<dipvalue name="512x385 @ 25KHz" default="yes"/>
-			<dipvalue name="512x256 @ 15KHz"/>
-		</dipswitch>
-		<dipswitch name="Graphics Speed">
-			<dipvalue name="45 MHz"/>
-			<dipvalue name="47 MHz"/>
-			<dipvalue name="49 MHz"/>
-			<dipvalue name="51 MHz" default="yes"/>
-		</dipswitch>
-		<dipswitch name="Players">
-			<dipvalue name="2"/>
-			<dipvalue name="4" default="yes"/>
-		</dipswitch>
-		<dipswitch name="Power On Self Test">
-			<dipvalue name="No" default="yes"/>
-			<dipvalue name="Yes"/>
-		</dipswitch>
-		<dipswitch name="Test Switch">
-			<dipvalue name="Off" default="yes"/>
-			<dipvalue name="On"/>
-		</dipswitch>
-		<driver status="good" color="good" sound="good" graphic="good" palettesize="65536"/>
-	</game>
-	<game name="blitz99a" sourcefile="seattle.c" cloneof="blitz99" romof="blitz99">
-		<description>NFL Blitz '99 (ver 1.2, Aug 28 1998)</description>
-		<year>1998</year>
-		<manufacturer>Midway Games</manufacturer>
-		<rom name="sound102.u95" merge="sound102.u95" size="32768" crc="bec7d3ae" sha1="db80aa4a645804a4574b07b9f34dec6b6b64190d" region="cpu2" offset="20000"/>
-		<rom name="bltz9910.u32" merge="bltz9910.u32" size="524288" crc="777119b2" sha1="40d255181c2f3a787919c339e83593fd506779a5" region="user1" offset="0"/>
-		<disk name="blitz99a.chd" sha1="43f834727ce01d7a63b482fc28cbf292477fc6f2" region="disks" index="0"/>
-		<rom name="481_blitz-99.u96" merge="481_blitz-99.u96" size="8192" crc="f58df548" sha1="5bda123035f49f06b4721ab4a1577a115470aa02" region="user4" offset="0"/>
 		<chip type="cpu" name="R5000" clock="150000000"/>
 		<chip type="cpu" soundonly="yes" name="ADSP2115" clock="16000000"/>
 		<chip type="audio" name="Custom"/>
@@ -318874,7 +317596,7 @@
 		<manufacturer>Midway Games</manufacturer>
 		<rom name="sound102.u95" size="32768" crc="bec7d3ae" sha1="db80aa4a645804a4574b07b9f34dec6b6b64190d" region="cpu2" offset="20000"/>
 		<rom name="bltz2k14.u32" size="524288" crc="ac4f0051" sha1="b8125c17370db7bfd9b783230b4ef3d5b22a2025" region="user1" offset="0"/>
-		<disk name="blitz2k.chd" sha1="e89b7fbd4b4a9854d47ae97493e0afffbd1f69e7" region="disks" index="0"/>
+		<disk name="blitz2k" sha1="e89b7fbd4b4a9854d47ae97493e0afffbd1f69e7" region="disks" index="0"/>
 		<rom name="494_blitz_2000.u96" size="8192" crc="f27b38a4" sha1="919a772d69d888738dd56c96ed443ccea67049aa" region="user4" offset="0"/>
 		<chip type="cpu" name="R5000" clock="150000000"/>
 		<chip type="cpu" soundonly="yes" name="ADSP2115" clock="16000000"/>
@@ -323687,6 +322409,110 @@
 			<dipvalue name="On" default="yes"/>
 		</dipswitch>
 		<driver status="good" color="good" sound="good" graphic="good" palettesize="2048"/>
+	</game>
+	<game name="metlfrzr" sourcefile="metlfrzr.c">
+		<description>Metal Freezer (Japan)</description>
+		<year>1989</year>
+		<manufacturer>Seibu Kaihatsu</manufacturer>
+		<rom name="1.15j" size="32768" crc="f59b5fa2" sha1="6033967dad5e64f45afbcb1b45c8eb79e0787afb" region="cpu1" offset="0"/>
+		<rom name="2.14j" size="65536" crc="21ecc248" sha1="2fccf7db73890faf7c489bfc43c88ded54d5052d" region="cpu1" offset="10000"/>
+		<rom name="t5182.rom" size="8192" crc="d354c8fc" sha1="a1c9e1ac293f107f69cc5788cf6abc3db1646e33" region="cpu2" offset="0"/>
+		<rom name="3.4h" size="32768" crc="36f88e54" sha1="5cbea56c7e547c353ae2f9256caaceb20e5e8503" region="cpu2" offset="8000"/>
+		<rom name="10.5a" size="65536" crc="3313e74a" sha1="8622dfb5c013173d5bb037254f4c23b1282404e1" region="gfx1" offset="1"/>
+		<rom name="12.7a" size="65536" crc="6da5fda9" sha1="9d7b0b26598f31da589fece3535a4d1405b03fc2" region="gfx1" offset="0"/>
+		<rom name="11.6a" size="65536" crc="fa6490b8" sha1="9a4c1e09b9e8fb256fec0a5ed120fece8a12e1c8" region="gfx2" offset="1"/>
+		<rom name="13.9a" size="65536" crc="a4f689ec" sha1="e58bfede3fabf4cfca76c20aafb3e9fb604777c9" region="gfx2" offset="0"/>
+		<rom name="14.13a" size="65536" crc="a9cd5225" sha1="f3d5e29ee08fb563fdc1af3c64128f2cd2feb987" region="gfx3" offset="1"/>
+		<rom name="16.11a" size="65536" crc="92f2cb49" sha1="498021d94b0fde216207076491702af2324a2dcc" region="gfx3" offset="0"/>
+		<rom name="15.12a" size="65536" crc="ce5c4c8b" sha1="2351d66ba51e80097ce53bfd448ac24901844cda" region="gfx4" offset="1"/>
+		<rom name="17.10a" size="65536" crc="3fec33f7" sha1="af086ba30fc4521a0114da2824f5baa04d225a89" region="gfx4" offset="0"/>
+		<rom name="n8s129a.7f" size="256" crc="c849d60b" sha1="0022fb71b3d777cadac7005e6156725df9bcaf90" region="proms" offset="0"/>
+		<rom name="n82s135n.9c" size="256" crc="7bbd52db" sha1="b9bab5fb515579d0270aea8b992a16eeb878f242" region="proms" offset="100"/>
+		<rom name="pld3.14h.bin" size="329" crc="8183f7f0" sha1="3cec53838120064374ecf4ebee048409c6f34081" region="user1" offset="0"/>
+		<rom name="pld8.4d.bin" size="329" crc="f1e35034" sha1="527faddbf2ac905fa59ebda8ea327e6e6a7c1fb6" region="user1" offset="149"/>
+		<chip type="cpu" name="Z80" clock="6000000"/>
+		<chip type="cpu" name="Z80" clock="3579545"/>
+		<chip type="audio" name="YM2151" clock="3579545"/>
+		<video screen="raster" orientation="vertical" width="224" height="256" aspectx="3" aspecty="4" refresh="60.000000"/>
+		<sound channels="1"/>
+		<input players="2" control="joy8way" buttons="2"/>
+		<dipswitch name="2-0">
+			<dipvalue name="No" default="yes"/>
+			<dipvalue name="Yes"/>
+		</dipswitch>
+		<dipswitch name="2-1">
+			<dipvalue name="No" default="yes"/>
+			<dipvalue name="Yes"/>
+		</dipswitch>
+		<dipswitch name="2-2">
+			<dipvalue name="No" default="yes"/>
+			<dipvalue name="Yes"/>
+		</dipswitch>
+		<dipswitch name="2-3">
+			<dipvalue name="No" default="yes"/>
+			<dipvalue name="Yes"/>
+		</dipswitch>
+		<dipswitch name="2-6">
+			<dipvalue name="No" default="yes"/>
+			<dipvalue name="Yes"/>
+		</dipswitch>
+		<dipswitch name="2-7">
+			<dipvalue name="No" default="yes"/>
+			<dipvalue name="Yes"/>
+		</dipswitch>
+		<dipswitch name="Cabinet">
+			<dipvalue name="Upright" default="yes"/>
+			<dipvalue name="Cocktail"/>
+		</dipswitch>
+		<dipswitch name="Service Mode">
+		</dipswitch>
+		<dipswitch name="Flip Screen">
+			<dipvalue name="Off" default="yes"/>
+			<dipvalue name="On"/>
+		</dipswitch>
+		<dipswitch name="Coin A">
+			<dipvalue name="5 Coins/1 Credit"/>
+			<dipvalue name="4 Coins/1 Credit"/>
+			<dipvalue name="3 Coins/1 Credit"/>
+			<dipvalue name="2 Coins/1 Credit"/>
+			<dipvalue name="1 Coin/1 Credit" default="yes"/>
+			<dipvalue name="1 Coin/2 Credits"/>
+			<dipvalue name="1 Coin/3 Credits"/>
+			<dipvalue name="1 Coin/5 Credits"/>
+		</dipswitch>
+		<dipswitch name="Coin B">
+			<dipvalue name="2 Coins/1 Credit"/>
+			<dipvalue name="2 Coins/3 Credits"/>
+			<dipvalue name="1 Coin/1 Credit" default="yes"/>
+			<dipvalue name="1 Coin/2 Credits"/>
+		</dipswitch>
+		<dipswitch name="Difficulty">
+			<dipvalue name="A"/>
+			<dipvalue name="B" default="yes"/>
+			<dipvalue name="C"/>
+			<dipvalue name="D"/>
+		</dipswitch>
+		<dipswitch name="Bonus Life">
+			<dipvalue name="20k, 50k, 100k"/>
+			<dipvalue name="30k, 80k, 150k" default="yes"/>
+			<dipvalue name="50k, 100k, 200k"/>
+			<dipvalue name="100k, 200k, 400k"/>
+		</dipswitch>
+		<dipswitch name="Lives">
+			<dipvalue name="1"/>
+			<dipvalue name="2"/>
+			<dipvalue name="3" default="yes"/>
+			<dipvalue name="4"/>
+		</dipswitch>
+		<dipswitch name="Level_Select">
+			<dipvalue name="Off" default="yes"/>
+			<dipvalue name="On"/>
+		</dipswitch>
+		<dipswitch name="Demo Sounds">
+			<dipvalue name="Off"/>
+			<dipvalue name="On" default="yes"/>
+		</dipswitch>
+		<driver status="good" color="good" sound="good" graphic="good" palettesize="512"/>
 	</game>
 	<game name="raiden" sourcefile="raiden.c">
 		<description>Raiden</description>
@@ -403988,6 +402814,84 @@
 		</dipswitch>
 		<driver status="good" color="good" sound="good" graphic="good" palettesize="4096"/>
 	</game>
+	<game name="fixfelng" sourcefile="neogeo.c" romof="neogeo">
+		<description>Fix-It Felix Jr. (NEO GEO)</description>
+		<year>2026</year>
+		<manufacturer>hack</manufacturer>
+		<biosset name="euro" description="Europe MVS (Ver. 2)" default="yes"/>
+		<biosset name="euro-s1" description="Europe MVS (Ver. 1)"/>
+		<biosset name="us" description="US MVS (Ver. 2?)"/>
+		<biosset name="us-e" description="US MVS (Ver. 1)"/>
+		<biosset name="asia" description="Asia MVS (Ver. 3)"/>
+		<biosset name="japan" description="Japan MVS (Ver. 3)"/>
+		<biosset name="japan-s2" description="Japan MVS (Ver. 2)"/>
+		<biosset name="unibios40" description="Universe Bios (Hack, Ver. 4.0)"/>
+		<biosset name="unibios33" description="Universe Bios (Hack, Ver. 3.3)"/>
+		<biosset name="unibios20" description="Universe Bios (Hack, Ver. 2.0)"/>
+		<biosset name="unibios13" description="Universe Bios (Hack, Ver. 1.3)"/>
+		<biosset name="unibios11" description="Universe Bios (Hack, Ver. 1.1)"/>
+		<biosset name="unibios10" description="Universe Bios (Hack, Ver. 1.0)"/>
+		<biosset name="debug" description="Debug MVS (Hack?)"/>
+		<biosset name="asia-aes" description="Asia AES"/>
+		<rom name="fixfelng.p1" size="1048576" crc="fc6a476e" region="cpu1" offset="0"/>
+		<rom name="fixfelng.s1" size="131072" crc="a26d5bf1" region="gfx1" offset="0"/>
+		<rom name="sfix.sfx" merge="sfix.sfx" size="131072" crc="354029fc" sha1="4ae4bf23b4c2acff875775d4cbff5583893ce2a1" region="gfx2" offset="0"/>
+		<rom name="sp-s2.sp1" merge="sp-s2.sp1" bios="euro" size="131072" crc="9036d879" sha1="4f5ed7105b7128794654ce82b51723e16e389543" region="user1" offset="0"/>
+		<rom name="sp-s.sp1" merge="sp-s.sp1" bios="euro-s1" size="131072" crc="c7f2fa45" sha1="09576ff20b4d6b365e78e6a5698ea450262697cd" region="user1" offset="0"/>
+		<rom name="usa_2slt.bin" merge="usa_2slt.bin" bios="us" size="131072" crc="e72943de" sha1="5c6bba07d2ec8ac95776aa3511109f5e1e2e92eb" region="user1" offset="0"/>
+		<rom name="sp-e.sp1" merge="sp-e.sp1" bios="us-e" size="131072" crc="2723a5b5" sha1="5dbff7531cf04886cde3ef022fb5ca687573dcb8" region="user1" offset="0"/>
+		<rom name="asia-s3.rom" merge="asia-s3.rom" bios="asia" size="131072" crc="91b64be3" sha1="720a3e20d26818632aedf2c2fd16c54f213543e1" region="user1" offset="0"/>
+		<rom name="vs-bios.rom" merge="vs-bios.rom" bios="japan" size="131072" crc="f0e8f27d" sha1="ecf01eda815909f1facec62abf3594eaa8d11075" region="user1" offset="0"/>
+		<rom name="sp-j2.sp1" merge="sp-j2.sp1" bios="japan-s2" size="131072" crc="acede59c" sha1="b6f97acd282fd7e94d9426078a90f059b5e9dd91" region="user1" offset="0"/>
+		<rom name="uni-bios_4_0.rom" merge="uni-bios_4_0.rom" bios="unibios40" size="131072" crc="a7aab458" sha1="938a0bda7d9a357240718c2cec319878d36b8f72" region="user1" offset="0"/>
+		<rom name="uni-bios_3_3.rom" merge="uni-bios_3_3.rom" bios="unibios33" size="131072" crc="24858466" sha1="0ad92efb0c2338426635e0159d1f60b4473d0785" region="user1" offset="0"/>
+		<rom name="uni-bios_2_0.rom" merge="uni-bios_2_0.rom" bios="unibios20" size="131072" crc="0c12c2ad" sha1="37bcd4d30f3892078b46841d895a6eff16dc921e" region="user1" offset="0"/>
+		<rom name="uni-bios_1_3.rom" merge="uni-bios_1_3.rom" bios="unibios13" size="131072" crc="b24b44a0" sha1="eca8851d30557b97c309a0d9f4a9d20e5b14af4e" region="user1" offset="0"/>
+		<rom name="uni-bios_1_1.rom" merge="uni-bios_1_1.rom" bios="unibios11" size="131072" crc="5dda0d84" sha1="4153d533c02926a2577e49c32657214781ff29b7" region="user1" offset="0"/>
+		<rom name="uni-bios_1_0.rom" merge="uni-bios_1_0.rom" bios="unibios10" size="131072" crc="0ce453a0" sha1="3b4c0cd26c176fc6b26c3a2f95143dd478f6abf9" region="user1" offset="0"/>
+		<rom name="neodebug.rom" merge="neodebug.rom" bios="debug" size="131072" crc="698ebb7d" sha1="081c49aa8cc7dad5939833dc1b18338321ea0a07" region="user1" offset="0"/>
+		<rom name="neo-epo.bin" merge="neo-epo.bin" bios="asia-aes" size="131072" crc="d27a71f1" sha1="1b3b22092f30c4d1b2c15f04d1670eb1e9fbea07" region="user1" offset="0"/>
+		<rom name="mame.sm1" merge="mame.sm1" size="131072" crc="97cf998b" sha1="977387a7c76ef9b21d0b01fa69830e949a9a9626" region="cpu2" offset="0"/>
+		<rom name="fixfelng.m1" size="131072" crc="4d5dae43" region="cpu2" offset="0"/>
+		<rom name="mamelo.lo" merge="mamelo.lo" size="65536" crc="e09e253c" sha1="2b1c719531dac9bb503f22644e6e4236b91e7cfc" region="gfx4" offset="0"/>
+		<rom name="fixfelng.v1" size="2097152" crc="155e48bc" region="sound1" soundonly="yes" offset="0"/>
+		<rom name="fixfelng.c1" size="1048576" crc="7a877af9" region="gfx3" offset="0"/>
+		<rom name="fixfelng.c2" size="1048576" crc="00281fba" region="gfx3" offset="1"/>
+		<chip type="cpu" name="68000" clock="12000000"/>
+		<chip type="cpu" soundonly="yes" name="Z80" clock="4000000"/>
+		<chip type="audio" name="YM2610" clock="8000000"/>
+		<video screen="raster" orientation="vertical" width="224" height="320" aspectx="3" aspecty="4" refresh="59.185608"/>
+		<sound channels="2"/>
+		<input players="2" control="joy8way" buttons="4" coins="2"/>
+		<dipswitch name="Test Switch">
+			<dipvalue name="Off" default="yes"/>
+			<dipvalue name="On"/>
+		</dipswitch>
+		<dipswitch name="Coin Chutes?">
+			<dipvalue name="1?"/>
+			<dipvalue name="2?" default="yes"/>
+		</dipswitch>
+		<dipswitch name="Autofire (in some games)">
+			<dipvalue name="Off" default="yes"/>
+			<dipvalue name="On"/>
+		</dipswitch>
+		<dipswitch name="COMM Setting">
+			<dipvalue name="Off" default="yes"/>
+			<dipvalue name="1"/>
+			<dipvalue name="2"/>
+			<dipvalue name="3"/>
+			<dipvalue name="4"/>
+		</dipswitch>
+		<dipswitch name="Free Play">
+			<dipvalue name="Off" default="yes"/>
+			<dipvalue name="On"/>
+		</dipswitch>
+		<dipswitch name="Freeze">
+			<dipvalue name="Off" default="yes"/>
+			<dipvalue name="On"/>
+		</dipswitch>
+		<driver status="good" color="good" sound="good" graphic="good" palettesize="4096"/>
+	</game>
 	<game name="mosyougi" sourcefile="neogeo.c" romof="neogeo">
 		<description>Syougi No Tatsujin - Master of Syougi</description>
 		<year>1995</year>
@@ -420860,5 +419764,23 @@
 		<year>1994</year>
 		<manufacturer>Namco</manufacturer>
 		<rom name="c76.bin" size="16384" crc="399faac7" sha1="ceb184ef0486caf715dd997101999785f67a40b8" region="user4" offset="0"/>
+	</game>
+	<game runnable="no" name="namcoc74">
+		<description>Namco C74 BIOS</description>
+		<year>1994</year>
+		<manufacturer>Namco</manufacturer>
+		<rom name="c74.bin" size="16384" crc="a3dce360" sha1="8f3248b1890abb2e649927240ae46f73bb171e3b" region="user4" offset="0"/>
+	</game>
+	<game runnable="no" name="model1io">
+		<description>Model 1 I/O board BIOS</description>
+		<year>1994</year>
+		<manufacturer>Sega</manufacturer>
+		<rom name="epr-14869c.25" size="65536" crc="24b68e64" sha1="c19d044d4c2fe551474492aa51922587394dd371" region="cpu4" offset="0"/>
+	</game>
+	<game runnable="no" name="model1io2">
+		<description>Model 1 I/O board 2 BIOS</description>
+		<year>1994</year>
+		<manufacturer>Sega</manufacturer>
+		<rom name="epr-17181.6" size="65536" crc="1add2b82" sha1="81892251d466f630a96af25bde652c20e47d7ede" region="cpu4" offset="0"/>
 	</game>
 </mame>
