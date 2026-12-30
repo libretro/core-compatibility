@@ -34,7 +34,7 @@ void banner(void)
 int main()
 {
 	banner();
-	char* dat = "mame2003-plus.xml";
+	char* dat = "mame2003-plus-roms.xml";
 	FILE *read;
 	FILE *write;
 	char readline[MAXCHAR];
