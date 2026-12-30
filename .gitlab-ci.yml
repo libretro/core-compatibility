@@ -15,7 +15,7 @@ stages:
 
     # MAME 2003-Plus
     - mkdir -p ${MEDIA_PATH}/${CI_PROJECT_NAME}/site/cores/mame2003-plus
-    - cd cores/mame2003-plus && make && ./datmagic && cd -
+    - cd cores/mame2003-plus && unzip mame2003-plus-roms.zip && make && ./datmagic && rm mame2003-plus-roms.xml && cd -
     - cp -f cores/mame2003-plus/mame2003-plus.html ${MEDIA_PATH}/${CI_PROJECT_NAME}/site/cores/mame2003-plus
 
     # MAME 2010
